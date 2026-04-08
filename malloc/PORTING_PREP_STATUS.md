@@ -21,6 +21,8 @@ The codebase is now in a "backend-bridge-entry" state:
 - backend bridge entry is present via weak symbols:
   - `__porting_jemalloc_malloc`
   - `__porting_tcmalloc_malloc`
+- placeholder providers now exist in glibc:
+  - `malloc/porting_backend_bridge.c`
 - if symbols are absent, dispatch returns null and behavior remains unchanged
 
 ## Next step (intentionally not done yet)

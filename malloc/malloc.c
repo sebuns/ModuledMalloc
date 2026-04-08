@@ -352,6 +352,7 @@
 
 /* Definition for getting more memory from the OS.  */
 #include "morecore.c"
+#include "porting_backend_bridge.c"
 
 #define MORECORE         (*__glibc_morecore)
 #define MORECORE_FAILURE  NULL
