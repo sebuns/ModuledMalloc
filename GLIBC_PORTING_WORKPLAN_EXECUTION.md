@@ -39,6 +39,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 15. `step15: add tcmalloc passthrough and lane hit instrumentation`
    - Added symmetric tcmalloc passthrough provider and lane-level bridge hit
      counters for wiring-path observability.
+16. `step16: add bridge hit control API`
+   - Added query/reset APIs for lane hit counters so validation flows can
+     assert bridge traversal without patching allocator logic.
 
 ## State classification
 

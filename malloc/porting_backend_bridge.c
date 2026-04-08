@@ -62,6 +62,23 @@ porting_tcmalloc_passthrough_enabled (void)
 static unsigned long __porting_bridge_hits_jemalloc;
 static unsigned long __porting_bridge_hits_tcmalloc;
 
+unsigned long
+__porting_bridge_hits (int lane)
+{
+  if (lane == 1)
+    return __porting_bridge_hits_jemalloc;
+  if (lane == 2)
+    return __porting_bridge_hits_tcmalloc;
+  return __porting_bridge_hits_jemalloc + __porting_bridge_hits_tcmalloc;
+}
+
+void
+__porting_bridge_hits_reset (void)
+{
+  __porting_bridge_hits_jemalloc = 0;
+  __porting_bridge_hits_tcmalloc = 0;
+}
+
 void *
 __porting_jemalloc_malloc (size_t bytes)
 {
