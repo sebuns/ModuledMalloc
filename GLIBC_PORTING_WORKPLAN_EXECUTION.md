@@ -30,6 +30,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 12. `step12: add concrete backend shim dispatch`
    - Replaced always-null placeholder behavior with shim dispatch that calls
      optional weak backend symbols when present and safely falls back when absent.
+13. `step13: add hook reentry guard for bridge path`
+   - Added guard logic to prevent recursive hook re-entry across malloc/free/
+     realloc/calloc/memalign bridge entrypoints.
 
 ## State classification
 

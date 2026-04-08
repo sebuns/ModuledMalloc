@@ -57,6 +57,23 @@ porting_allocator_hook_enabled (void)
   return porting_streq (v, "1");
 }
 
+static __thread int __porting_hook_active;
+
+static __always_inline int
+porting_allocator_hook_try_enter (void)
+{
+  if (__porting_hook_active)
+    return 0;
+  __porting_hook_active = 1;
+  return 1;
+}
+
+static __always_inline void
+porting_allocator_hook_leave (void)
+{
+  __porting_hook_active = 0;
+}
+
 static __always_inline enum porting_allocator_lane
 porting_allocator_selected_lane (void)
 {

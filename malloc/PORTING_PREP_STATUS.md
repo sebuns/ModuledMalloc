@@ -39,6 +39,7 @@ The codebase is now in a "backend-bridge-entry" state:
 - shim behavior:
   - if backend symbols are absent, dispatch returns null and behavior remains unchanged
   - if backend symbols are present and return handled values, hook can use bridge path
+  - hook path has a reentry guard to prevent recursive bridge dispatch loops
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
