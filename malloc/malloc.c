@@ -3285,14 +3285,20 @@ __libc_malloc (size_t bytes)
   if (__glibc_unlikely (porting_allocator_hook_enabled ()))
     {
       enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      enum porting_dispatch_status dsp = porting_allocator_dispatch_status (lane);
+      struct porting_boundary_check_result chk;
       struct porting_hook_observation obs;
+      void *bridge_ret = 0;
       if (porting_allocator_lane_is_active (lane))
         {
-          /* Backend dispatch is intentionally not wired in pre-port stage. */
+          (void) porting_allocator_boundary_assess (lane, &chk);
+          bridge_ret = porting_allocator_dispatch_stub (lane, bytes);
         }
       obs.lane = lane;
-      obs.dispatch = PORTING_DISPATCH_DISABLED;
+      obs.dispatch = dsp;
       (void) obs;
+      (void) porting_allocator_lane_name (lane);
+      (void) bridge_ret;
     }
 
 #if USE_TCACHE

@@ -24,6 +24,14 @@ struct porting_hook_observation
   enum porting_dispatch_status dispatch;
 };
 
+struct porting_boundary_check_result
+{
+  int abi_ok;
+  int lock_fork_ok;
+  int sysdeps_ok;
+  int failfast_ok;
+};
+
 static __always_inline int
 porting_allocator_hook_enabled (void)
 {
@@ -41,6 +49,52 @@ porting_allocator_lane_is_active (enum porting_allocator_lane lane)
 {
   return lane == PORTING_ALLOCATOR_JEMALLOC
          || lane == PORTING_ALLOCATOR_TCMALLOC;
+}
+
+static __always_inline enum porting_dispatch_status
+porting_allocator_dispatch_status (enum porting_allocator_lane lane)
+{
+  if (porting_allocator_lane_is_active (lane))
+    return PORTING_DISPATCH_READY;
+  return PORTING_DISPATCH_DISABLED;
+}
+
+static __always_inline const char *
+porting_allocator_lane_name (enum porting_allocator_lane lane)
+{
+  switch (lane)
+    {
+    case PORTING_ALLOCATOR_JEMALLOC:
+      return "jemalloc";
+    case PORTING_ALLOCATOR_TCMALLOC:
+      return "tcmalloc";
+    case PORTING_ALLOCATOR_NONE:
+    default:
+      return "none";
+    }
+}
+
+static __always_inline int
+porting_allocator_boundary_assess (enum porting_allocator_lane lane,
+                                   struct porting_boundary_check_result *out)
+{
+  if (out == 0)
+    return -1;
+
+  out->abi_ok = 0;
+  out->lock_fork_ok = 0;
+  out->sysdeps_ok = 0;
+  out->failfast_ok = 0;
+
+  return porting_allocator_lane_is_active (lane) ? 0 : -1;
+}
+
+static __always_inline void *
+porting_allocator_dispatch_stub (enum porting_allocator_lane lane, size_t bytes)
+{
+  (void) lane;
+  (void) bytes;
+  return 0;
 }
 
 #endif /* PORTING_ALLOCATOR_BOUNDARY_H */
