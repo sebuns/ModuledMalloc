@@ -97,4 +97,30 @@ porting_allocator_dispatch_stub (enum porting_allocator_lane lane, size_t bytes)
   return 0;
 }
 
+static __always_inline void
+porting_allocator_collect_observation (enum porting_allocator_lane lane,
+                                       struct porting_hook_observation *obs)
+{
+  if (obs == 0)
+    return;
+  obs->lane = lane;
+  obs->dispatch = porting_allocator_dispatch_status (lane);
+}
+
+static __always_inline int
+porting_allocator_dispatch_result_valid (void *ptr)
+{
+  return ptr != 0;
+}
+
+static __always_inline int
+porting_allocator_observation_valid (enum porting_allocator_lane lane,
+                                     const struct porting_hook_observation *obs)
+{
+  if (obs == 0)
+    return 0;
+  return obs->lane == lane
+         && obs->dispatch == porting_allocator_dispatch_status (lane);
+}
+
 #endif /* PORTING_ALLOCATOR_BOUNDARY_H */

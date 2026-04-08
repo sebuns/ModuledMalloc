@@ -3294,8 +3294,9 @@ __libc_malloc (size_t bytes)
           (void) porting_allocator_boundary_assess (lane, &chk);
           bridge_ret = porting_allocator_dispatch_stub (lane, bytes);
         }
-      obs.lane = lane;
-      obs.dispatch = dsp;
+      porting_allocator_collect_observation (lane, &obs);
+      (void) porting_allocator_dispatch_result_valid (bridge_ret);
+      (void) porting_allocator_observation_valid (lane, &obs);
       (void) obs;
       (void) porting_allocator_lane_name (lane);
       (void) bridge_ret;
