@@ -12,10 +12,18 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
    - Added boundary placeholders, dispatch status/stub, and lane naming.
 4. `step3: add observation validation helpers and pre-port status doc`
    - Added observation validation helpers and explicit pre-port state document.
+5. `step4: document clean commit stack and pre-port boundary`
+   - Recorded clean-stack progression and next patch boundary.
+6. `step5: add weak-symbol backend bridge entrypoints`
+   - Added weak dispatch entrypoints for jemalloc/tcmalloc bridge symbols.
+7. `step6: add env-gated hook enable and lane selection`
+   - Gated hook by environment and selected lane by environment value.
+8. `step7: add backend bridge contract header`
+   - Added explicit backend symbol contract header and referenced it in status doc.
 
 ## State classification
 
-- Status: pre-port ready
+- Status: pre-port complete (bridge entry + lane control + contract ready)
 - Runtime backend wiring:
   - jemalloc: not connected
   - tcmalloc: not connected
@@ -24,6 +32,6 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 
 ## Next patch boundary
 
-The next commit should be the first commit that introduces actual backend bridge wiring
-for a selected lane. That commit should preserve ABI/lock/sysdeps/error-path invariants
-while enabling controlled dispatch.
+The next commit should introduce the first concrete backend bridge implementation
+(jemalloc or tcmalloc symbol provider) while preserving
+ABI/lock/sysdeps/error-path invariants.

@@ -27,3 +27,11 @@ The codebase is now in a "backend-bridge-entry" state:
 
 - Provide concrete bridge implementations from allocator side and enable controlled lane switch
 - Keep ABI/lock/sysdeps/error-path invariants intact while enabling controlled dispatch
+
+## Backend contract reference
+
+- Bridge contract header:
+  - `malloc/porting_backend_bridge_contract.h`
+- Expected symbols:
+  - `__porting_jemalloc_malloc(size_t)`
+  - `__porting_tcmalloc_malloc(size_t)`
