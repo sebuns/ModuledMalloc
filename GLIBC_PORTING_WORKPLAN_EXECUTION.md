@@ -24,6 +24,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
    - Added placeholder bridge symbol providers in glibc malloc build path.
 10. `step9: wire conditional bridge return path`
    - Added conditional bridge-return path for active lane with non-null backend result.
+11. `step11: extend bridge surface to free/realloc/calloc/memalign`
+   - Extended bridge contract/providers and added disabled hook entrypoints for
+     `__libc_free`, `__libc_realloc`, `__libc_calloc`, and `__libc_memalign`.
 
 ## State classification
 
@@ -36,6 +39,6 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 
 ## Next patch boundary
 
-The next commit should introduce the first concrete backend bridge implementation
-(jemalloc or tcmalloc symbol provider) while preserving
-ABI/lock/sysdeps/error-path invariants.
+The next commit should replace placeholder providers with a concrete backend
+implementation for one lane (jemalloc or tcmalloc) and validate behavior under
+`GLIBC_PORTING_ENABLE=1` with allocator lane switching.

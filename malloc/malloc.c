@@ -3345,6 +3345,13 @@ __libc_free (void *mem)
   if (mem == NULL)                              /* free(0) has no effect */
     return;
 
+  if (__glibc_unlikely (porting_allocator_hook_enabled ()))
+    {
+      enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      if (__glibc_unlikely (porting_allocator_dispatch_free_stub (lane, mem)))
+        return;
+    }
+
   /* Quickly check that the freed pointer matches the tag for the memory.
      This gives a useful double-free detection.  */
   if (__glibc_unlikely (mtag_enabled))
@@ -3405,6 +3412,14 @@ __libc_realloc (void *oldmem, size_t bytes)
   INTERNAL_SIZE_T nb;         /* padded request size */
 
   void *newp;             /* chunk to return */
+  if (__glibc_unlikely (porting_allocator_hook_enabled ()))
+    {
+      enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      void *bridge_ret =
+        porting_allocator_dispatch_realloc_stub (lane, oldmem, bytes);
+      if (__glibc_unlikely (porting_allocator_should_return_bridge (lane, bridge_ret)))
+        return bridge_ret;
+    }
 
   /* realloc of null is supposed to be same as malloc */
   if (oldmem == NULL)
@@ -3527,6 +3542,14 @@ libc_hidden_def (__libc_realloc)
 void *
 __libc_memalign (size_t alignment, size_t bytes)
 {
+  if (__glibc_unlikely (porting_allocator_hook_enabled ()))
+    {
+      enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      void *bridge_ret =
+        porting_allocator_dispatch_memalign_stub (lane, alignment, bytes);
+      if (__glibc_unlikely (porting_allocator_should_return_bridge (lane, bridge_ret)))
+        return bridge_ret;
+    }
   return _mid_memalign (alignment, bytes);
 }
 libc_hidden_def (__libc_memalign)
@@ -3761,6 +3784,14 @@ void *
 __libc_calloc (size_t n, size_t elem_size)
 {
   size_t bytes;
+  if (__glibc_unlikely (porting_allocator_hook_enabled ()))
+    {
+      enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      void *bridge_ret =
+        porting_allocator_dispatch_calloc_stub (lane, n, elem_size);
+      if (__glibc_unlikely (porting_allocator_should_return_bridge (lane, bridge_ret)))
+        return bridge_ret;
+    }
 
   if (__glibc_unlikely (__builtin_mul_overflow (n, elem_size, &bytes)))
     {

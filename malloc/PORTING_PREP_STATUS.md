@@ -4,7 +4,12 @@ This document captures the current pre-port state in `works/porting-20260408-cle
 
 ## Current state
 
-- A disabled hook gate is wired into `__libc_malloc`.
+- A disabled hook gate is wired into:
+  - `__libc_malloc`
+  - `__libc_free`
+  - `__libc_realloc`
+  - `__libc_memalign`
+  - `__libc_calloc`
 - Lane metadata exists for:
   - `PORTING_ALLOCATOR_JEMALLOC`
   - `PORTING_ALLOCATOR_TCMALLOC`
@@ -18,9 +23,17 @@ This document captures the current pre-port state in `works/porting-20260408-cle
 The codebase is now in a "backend-bridge-entry" state:
 
 - glibc-side boundary and hook scaffolding is ready
-- backend bridge entry is present via weak symbols:
+- backend bridge entry is present via bridge symbols:
   - `__porting_jemalloc_malloc`
   - `__porting_tcmalloc_malloc`
+  - `__porting_jemalloc_free`
+  - `__porting_tcmalloc_free`
+  - `__porting_jemalloc_realloc`
+  - `__porting_tcmalloc_realloc`
+  - `__porting_jemalloc_memalign`
+  - `__porting_tcmalloc_memalign`
+  - `__porting_jemalloc_calloc`
+  - `__porting_tcmalloc_calloc`
 - placeholder providers now exist in glibc:
   - `malloc/porting_backend_bridge.c`
 - if symbols are absent, dispatch returns null and behavior remains unchanged
@@ -40,3 +53,11 @@ The codebase is now in a "backend-bridge-entry" state:
 - Expected symbols:
   - `__porting_jemalloc_malloc(size_t)`
   - `__porting_tcmalloc_malloc(size_t)`
+  - `__porting_jemalloc_free(void *)`
+  - `__porting_tcmalloc_free(void *)`
+  - `__porting_jemalloc_realloc(void *, size_t)`
+  - `__porting_tcmalloc_realloc(void *, size_t)`
+  - `__porting_jemalloc_memalign(size_t, size_t)`
+  - `__porting_tcmalloc_memalign(size_t, size_t)`
+  - `__porting_jemalloc_calloc(size_t, size_t)`
+  - `__porting_tcmalloc_calloc(size_t, size_t)`
