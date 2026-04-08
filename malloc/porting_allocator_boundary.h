@@ -92,8 +92,15 @@ porting_allocator_boundary_assess (enum porting_allocator_lane lane,
 static __always_inline void *
 porting_allocator_dispatch_stub (enum porting_allocator_lane lane, size_t bytes)
 {
-  (void) lane;
-  (void) bytes;
+  extern void *__porting_jemalloc_malloc (size_t) __attribute__ ((weak));
+  extern void *__porting_tcmalloc_malloc (size_t) __attribute__ ((weak));
+
+  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_malloc != 0)
+    return __porting_jemalloc_malloc (bytes);
+
+  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_malloc != 0)
+    return __porting_tcmalloc_malloc (bytes);
+
   return 0;
 }
 

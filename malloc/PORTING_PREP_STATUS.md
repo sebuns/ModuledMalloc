@@ -15,12 +15,15 @@ This document captures the current pre-port state in `works/porting-20260408-cle
 
 ## What this means
 
-The codebase is now in a "just-before-backend-port" state:
+The codebase is now in a "backend-bridge-entry" state:
 
 - glibc-side boundary and hook scaffolding is ready
-- actual jemalloc/tcmalloc backend dispatch is not connected yet
+- backend bridge entry is present via weak symbols:
+  - `__porting_jemalloc_malloc`
+  - `__porting_tcmalloc_malloc`
+- if symbols are absent, dispatch returns null and behavior remains unchanged
 
 ## Next step (intentionally not done yet)
 
-- Introduce real backend bridge wiring for selected lane
+- Provide concrete bridge implementations from allocator side and enable controlled lane switch
 - Keep ABI/lock/sysdeps/error-path invariants intact while enabling controlled dispatch
