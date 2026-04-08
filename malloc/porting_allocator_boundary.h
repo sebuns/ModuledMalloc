@@ -1,0 +1,46 @@
+#ifndef PORTING_ALLOCATOR_BOUNDARY_H
+#define PORTING_ALLOCATOR_BOUNDARY_H
+
+#include <stddef.h>
+
+/* Pre-port boundary model: prepare glibc-side hook surface while keeping
+   runtime behavior unchanged until allocator backend integration starts. */
+enum porting_allocator_lane
+{
+  PORTING_ALLOCATOR_NONE = 0,
+  PORTING_ALLOCATOR_JEMALLOC = 1,
+  PORTING_ALLOCATOR_TCMALLOC = 2
+};
+
+enum porting_dispatch_status
+{
+  PORTING_DISPATCH_DISABLED = 0,
+  PORTING_DISPATCH_READY = 1
+};
+
+struct porting_hook_observation
+{
+  enum porting_allocator_lane lane;
+  enum porting_dispatch_status dispatch;
+};
+
+static __always_inline int
+porting_allocator_hook_enabled (void)
+{
+  return 0;
+}
+
+static __always_inline enum porting_allocator_lane
+porting_allocator_selected_lane (void)
+{
+  return PORTING_ALLOCATOR_NONE;
+}
+
+static __always_inline int
+porting_allocator_lane_is_active (enum porting_allocator_lane lane)
+{
+  return lane == PORTING_ALLOCATOR_JEMALLOC
+         || lane == PORTING_ALLOCATOR_TCMALLOC;
+}
+
+#endif /* PORTING_ALLOCATOR_BOUNDARY_H */

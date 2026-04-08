@@ -248,6 +248,7 @@
 #include <libc-mtag.h>
 
 #include <malloc/malloc-internal.h>
+#include <malloc/porting_allocator_boundary.h>
 
 /* For SINGLE_THREAD_P.  */
 #include <sysdep-cancel.h>
@@ -3281,6 +3282,19 @@ __libc_malloc2 (size_t bytes)
 void *
 __libc_malloc (size_t bytes)
 {
+  if (__glibc_unlikely (porting_allocator_hook_enabled ()))
+    {
+      enum porting_allocator_lane lane = porting_allocator_selected_lane ();
+      struct porting_hook_observation obs;
+      if (porting_allocator_lane_is_active (lane))
+        {
+          /* Backend dispatch is intentionally not wired in pre-port stage. */
+        }
+      obs.lane = lane;
+      obs.dispatch = PORTING_DISPATCH_DISABLED;
+      (void) obs;
+    }
+
 #if USE_TCACHE
   size_t nb = checked_request2size (bytes);
 
