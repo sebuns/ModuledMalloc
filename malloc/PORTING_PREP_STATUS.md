@@ -29,7 +29,8 @@ The codebase is now in a "backend-bridge-entry" state:
 
 ## Next step (intentionally not done yet)
 
-- Provide concrete bridge implementations from allocator side and enable controlled lane switch
+- Replace placeholder providers with real jemalloc/tcmalloc bridge implementations
+- Validate dispatch correctness (malloc/free/realloc/memalign/calloc) under lane switch
 - Keep ABI/lock/sysdeps/error-path invariants intact while enabling controlled dispatch
 
 ## Backend contract reference

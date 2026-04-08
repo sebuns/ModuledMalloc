@@ -20,10 +20,14 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
    - Gated hook by environment and selected lane by environment value.
 8. `step7: add backend bridge contract header`
    - Added explicit backend symbol contract header and referenced it in status doc.
+9. `step8: add in-tree bridge symbol providers`
+   - Added placeholder bridge symbol providers in glibc malloc build path.
+10. `step9: wire conditional bridge return path`
+   - Added conditional bridge-return path for active lane with non-null backend result.
 
 ## State classification
 
-- Status: pre-port complete (bridge entry + lane control + contract ready)
+- Status: backend-wireable (hook gate + lane control + bridge providers + return path)
 - Runtime backend wiring:
   - jemalloc: not connected
   - tcmalloc: not connected
