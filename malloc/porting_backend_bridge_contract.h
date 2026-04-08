@@ -18,5 +18,6 @@ extern int __porting_jemalloc_free (void *mem);
 extern int __porting_tcmalloc_free (void *mem);
 extern unsigned long __porting_bridge_hits (int lane);
 extern void __porting_bridge_hits_reset (void);
+extern void __porting_bridge_selftest_maybe_run (void);
 
 #endif /* PORTING_BACKEND_BRIDGE_CONTRACT_H */

@@ -42,6 +42,10 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 16. `step16: add bridge hit control API`
    - Added query/reset APIs for lane hit counters so validation flows can
      assert bridge traversal without patching allocator logic.
+17. `step17: add env-gated bridge selftest hook`
+   - `GLIBC_PORTING_SELFTEST=1` with hook + lane + matching passthrough runs a
+     one-shot malloc family exercise on first `__libc_malloc` entry (hit
+     counters observable via `__porting_bridge_hits`).
 
 ## State classification
 

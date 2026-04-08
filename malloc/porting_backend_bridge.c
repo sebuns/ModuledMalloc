@@ -4,6 +4,7 @@
 
 #include <stddef.h>
 #include <stdlib.h>
+#include <malloc.h>
 
 /* Optional backend entrypoints.
    Real backend wiring can provide any subset of these symbols. */
@@ -77,6 +78,47 @@ __porting_bridge_hits_reset (void)
 {
   __porting_bridge_hits_jemalloc = 0;
   __porting_bridge_hits_tcmalloc = 0;
+}
+
+/* One-shot wiring check: with hook + lane + passthrough, public malloc family
+   should traverse the bridge (hit counters increase).  Gated by
+   GLIBC_PORTING_SELFTEST=1.  */
+void
+__porting_bridge_selftest_maybe_run (void)
+{
+  static int done;
+  if (done)
+    return;
+  if (!porting_bridge_streq (getenv ("GLIBC_PORTING_SELFTEST"), "1"))
+    return;
+  if (!porting_bridge_streq (getenv ("GLIBC_PORTING_ENABLE"), "1"))
+    return;
+  const char *lane = getenv ("GLIBC_PORTING_ALLOCATOR");
+  int lane_arg;
+  if (porting_bridge_streq (lane, "jemalloc"))
+    {
+      if (!porting_jemalloc_passthrough_enabled ())
+	return;
+      lane_arg = 1;
+    }
+  else if (porting_bridge_streq (lane, "tcmalloc"))
+    {
+      if (!porting_tcmalloc_passthrough_enabled ())
+	return;
+      lane_arg = 2;
+    }
+  else
+    return;
+  done = 1;
+  __porting_bridge_hits_reset ();
+  void *p = malloc (64);
+  void *q = realloc (p, 128);
+  free (q);
+  void *r = calloc (1, 32);
+  free (r);
+  void *s = memalign (16, 64);
+  free (s);
+  (void) __porting_bridge_hits (lane_arg);
 }
 
 void *

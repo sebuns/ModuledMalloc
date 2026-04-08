@@ -3283,6 +3283,7 @@ __libc_malloc2 (size_t bytes)
 void *
 __libc_malloc (size_t bytes)
 {
+  __porting_bridge_selftest_maybe_run ();
   if (__glibc_unlikely (porting_allocator_hook_enabled ())
       && __glibc_unlikely (porting_allocator_hook_try_enter ()))
     {

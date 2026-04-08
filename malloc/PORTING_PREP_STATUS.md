@@ -50,6 +50,9 @@ The codebase is now in a "backend-bridge-entry" state:
   - bridge hit counters are queryable/resettable:
     - `__porting_bridge_hits(int lane)` (`lane=1 jemalloc`, `lane=2 tcmalloc`, other=total)
     - `__porting_bridge_hits_reset()`
+  - optional one-shot wiring exercise (first `__libc_malloc` entry only):
+    - `GLIBC_PORTING_SELFTEST=1` with hook + lane + matching `*_PROVIDER=passthrough`
+    - `__porting_bridge_selftest_maybe_run()` (also invoked from `__libc_malloc`)
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
@@ -98,3 +101,6 @@ The codebase is now in a "backend-bridge-entry" state:
   - `GLIBC_PORTING_ENABLE=1`
   - `GLIBC_PORTING_ALLOCATOR=tcmalloc`
   - `GLIBC_PORTING_TCMALLOC_PROVIDER=passthrough`
+- Optional: add `GLIBC_PORTING_SELFTEST=1` to run a single malloc/realloc/free/calloc/memalign
+  cycle on first allocation; `__porting_bridge_hits` for the active lane should be non-zero
+  afterward (passthrough mode resets hits before the cycle).
