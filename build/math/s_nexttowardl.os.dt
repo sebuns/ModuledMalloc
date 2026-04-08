@@ -1,0 +1,15 @@
+/home/sebuns/workspace/ModuledMalloc/glibc/build/math/s_nexttowardl.os: \
+ s_nexttowardl.c ../include/stdc-predef.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h \
+ ../include/libc-symbols.h ../include/libc-misc.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/config.h \
+ ../sysdeps/generic/libc-symver.h ../include/libc-diag.h \
+ ../sysdeps/generic/symbol-hacks.h
+../include/stdc-predef.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h:
+../include/libc-symbols.h:
+../include/libc-misc.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/config.h:
+../sysdeps/generic/libc-symver.h:
+../include/libc-diag.h:
+../sysdeps/generic/symbol-hacks.h:

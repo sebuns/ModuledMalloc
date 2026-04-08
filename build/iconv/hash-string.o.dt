@@ -1,0 +1,16 @@
+/home/sebuns/workspace/ModuledMalloc/glibc/build/iconv/hash-string.o: \
+ ../intl/hash-string.c ../include/stdc-predef.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h \
+ ../include/libc-symbols.h ../include/libc-misc.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/config.h \
+ ../sysdeps/generic/libc-symver.h ../include/libc-diag.h \
+ ../sysdeps/generic/symbol-hacks.h ../intl/hash-string.h
+../include/stdc-predef.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h:
+../include/libc-symbols.h:
+../include/libc-misc.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/config.h:
+../sysdeps/generic/libc-symver.h:
+../include/libc-diag.h:
+../sysdeps/generic/symbol-hacks.h:
+../intl/hash-string.h:

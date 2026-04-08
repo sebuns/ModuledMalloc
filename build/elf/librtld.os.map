@@ -1,0 +1,2037 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__libc_check_standard_fds)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (rtld_errno)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__closedir)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__fdopendir)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__readdir64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__rewinddir)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os) (__getdents64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (_dl_addr_inside_object)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__profile_frequency)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__profil)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__access)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___fstat64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___fstatat64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__lseek)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___lstat64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__openat64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___stat64)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___close_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___close_nocancel_nostatus)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___fcntl64_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___open64_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___pread64_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___read_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI___write_nocancel)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__libc_scratch_buffer_set_array_size)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__fd_to_filename)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__mmap)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__mprotect)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__munmap)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__is_decorate_maps_enabled)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__lll_lock_wait_private)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__GI__exit)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__getpid)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__uname)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__environ)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__sigsetjmp)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__longjmp)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os) (__libc_sigaction)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (_itoa_word)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os) (__GI__itoa_upper_digits)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (getenv)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (memchr)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (memcmp)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (memmove)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (memset)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (stpcpy)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strchr)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strcmp)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strcspn)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (__strdup)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strerrorname_np)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strlen)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strncmp)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os (strnlen)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os) (__strchrnul)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os) (__setitimer)
+/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+                              /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os) (__get_errname)
+
+Merging program properties
+
+
+Discarded input sections
+
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+START GROUP
+LOAD /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+LOAD /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a
+LOAD /usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a
+END GROUP
+
+.interp
+ *(.interp)
+
+.note.gnu.property
+                0x0000000000000000       0x20
+ .note.gnu.property
+                0x0000000000000000       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rela.init
+ *(.rela.init)
+
+.rela.text
+ *(.rela.text)
+
+.rela.fini
+ *(.rela.fini)
+
+.rela.rodata
+ *(.rela.rodata)
+
+.rela.data.rel.ro
+ *(.rela.data.rel.ro)
+
+.rela.data
+ *(.rela.data)
+
+.rela.tdata
+ *(.rela.tdata)
+
+.rela.tbss
+ *(.rela.tbss)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rela.got
+ *(.rela.got)
+
+.rela.bss
+ *(.rela.bss)
+
+.rela.ldata
+ *(.rela.ldata)
+
+.rela.lbss
+ *(.rela.lbss)
+
+.rela.lrodata
+ *(.rela.lrodata)
+
+.rela.ifunc
+ *(.rela.ifunc)
+
+.rela.plt
+ *(.rela.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x0000000000000000    0x26a73
+ *(.text .stub)
+ .text          0x0000000000000000    0x212a4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                _dl_call_libc_early_init
+                0x0000000000000070                _dl_call_fini
+                0x00000000000001c0                _dl_signal_exception
+                0x00000000000001c0                __GI__dl_signal_exception
+                0x0000000000000220                __GI__dl_signal_error
+                0x0000000000000220                _dl_signal_error
+                0x0000000000000290                _dl_signal_cexception
+                0x0000000000000320                _dl_signal_cerror
+                0x00000000000003a0                _dl_receive_error
+                0x0000000000000440                _dl_catch_exception
+                0x0000000000000440                __GI__dl_catch_exception
+                0x00000000000005c0                _dl_catch_error
+                0x0000000000000710                _dl_close_worker
+                0x0000000000001500                _dl_close
+                0x0000000000001570                _dl_debug_post_relocate
+                0x00000000000015f0                _dl_debug_update
+                0x0000000000001640                _dl_debug_change_state
+                0x0000000000001680                _dl_debug_initialize
+                0x0000000000001760                _dl_debug_state
+                0x0000000000001760                __GI__dl_debug_state
+                0x00000000000017b0                _dl_map_object_deps
+                0x00000000000027c0                _dl_error_free
+                0x00000000000027f0                _dl_exception_create
+                0x00000000000027f0                __GI__dl_exception_create
+                0x00000000000028c0                __GI__dl_exception_create_format
+                0x00000000000028c0                _dl_exception_create_format
+                0x0000000000002ce0                _dl_exception_free
+                0x0000000000002ce0                __GI__dl_exception_free
+                0x0000000000002d10                _dl_make_stack_executable
+                0x0000000000002d60                _dl_handle_execstack_tunable
+                0x0000000000003080                __GI__dl_find_object
+                0x0000000000003080                _dl_find_object
+                0x00000000000033d0                _dlfo_sort_mappings
+                0x0000000000003490                _dl_find_object_init
+                0x0000000000003640                _dl_find_object_update
+                0x0000000000003a90                _dl_find_object_dlclose
+                0x0000000000003b60                _dl_find_object_freeres
+                0x0000000000003bd0                _dl_fini
+                0x0000000000003f80                _dl_init
+                0x00000000000050a0                _dl_dst_count
+                0x0000000000005150                _dl_dst_substitute
+                0x00000000000058c0                _dl_init_paths
+                0x0000000000005c30                _dl_process_pt_gnu_property
+                0x00000000000077f0                _dl_lookup_map
+                0x00000000000078f0                _dl_map_new_object
+                0x0000000000008390                _dl_map_object
+                0x0000000000008400                _dl_rtld_di_serinfo
+                0x00000000000093b0                _dl_lookup_symbol_x
+                0x0000000000009f90                _dl_lookup_direct
+                0x000000000000a130                __minimal_malloc
+                0x000000000000a260                __minimal_calloc
+                0x000000000000a2a0                __minimal_free
+                0x000000000000a2e0                __minimal_realloc
+                0x000000000000a360                _dl_sysdep_read_whole_file
+                0x000000000000a3f0                _dl_name_match_p
+                0x000000000000a460                _dl_higher_prime_number
+                0x000000000000a4b0                _dl_strtoul
+                0x000000000000a660                _dl_add_to_namespace_list
+                0x000000000000a700                _dl_new_object
+                0x000000000000af20                __GI__dl_find_dso_for_object
+                0x000000000000af20                _dl_find_dso_for_object
+                0x000000000000afd0                _dl_open
+                0x000000000000b3e0                _dl_show_scope
+                0x000000000000bec0                _dl_get_origin
+                0x000000000000c020                _dl_canonicalize
+                0x000000000000c660                _dl_debug_printf
+                0x000000000000c710                _dl_debug_printf_c
+                0x000000000000c7c0                _dl_dprintf
+                0x000000000000c860                _dl_printf
+                0x000000000000c910                _dl_error_printf
+                0x000000000000c9c0                _dl_fatal_printf
+                0x000000000000c9c0                __GI__dl_fatal_printf
+                0x000000000000ca70                _dl_readonly_area
+                0x000000000000cbd0                _dl_try_allocate_static_tls
+                0x000000000000ccf0                _dl_allocate_static_tls
+                0x000000000000cd30                _dl_protect_relro
+                0x000000000000cdb0                _dl_reloc_bad_type
+                0x000000000000ce90                _dl_relocate_object_no_relro
+                0x000000000000f6f0                _dl_relocate_object
+                0x000000000000f720                _dl_fixup
+                0x000000000000f9c0                _dl_profile_fixup
+                0x000000000000fd00                _dl_scope_free
+                0x000000000000fdd0                _dl_setup_hash
+                0x000000000000ff60                _dl_sort_maps_init
+                0x000000000000ff90                _dl_sort_maps
+                0x00000000000104a0                __thread_gscope_wait
+                0x0000000000010990                _dl_tls_static_surplus_init
+                0x0000000000010a30                _dl_assign_tls_modid
+                0x0000000000010b10                _dl_count_modids
+                0x0000000000010b80                _dl_determine_tlsoffset
+                0x0000000000010d70                _dl_get_tls_static_info
+                0x0000000000010d90                _dl_allocate_tls_storage
+                0x0000000000010e90                __GI__dl_allocate_tls_init
+                0x0000000000010e90                _dl_allocate_tls_init
+                0x0000000000011090                __GI__dl_allocate_tls
+                0x0000000000011090                _dl_allocate_tls
+                0x00000000000110d0                _dl_deallocate_tls
+                0x00000000000110d0                __GI__dl_deallocate_tls
+                0x0000000000011180                _dl_update_slotinfo
+                0x0000000000011380                __GI___tls_get_addr
+                0x0000000000011380                ___tls_get_addr
+                0x00000000000113e0                _dl_tls_get_addr_soft
+                0x0000000000011460                _dl_tls_initial_modid_limit_setup
+                0x00000000000114b0                _dl_add_to_slotinfo
+                0x00000000000115f0                _dl_init_static_tls
+                0x0000000000011720                __tls_get_addr_slow
+                0x0000000000011770                __tls_pre_init_tp
+                0x00000000000117d0                __tls_init_tp
+                0x0000000000011930                _dl_runtime_profile_sse
+                0x0000000000011ac0                _dl_runtime_resolve_fxsave
+                0x0000000000011b40                _dl_runtime_resolve_xsave
+                0x0000000000011c10                _dl_runtime_resolve_xsavec
+                0x0000000000011ea0                __tunable_is_initialized
+                0x0000000000011ea0                __GI___tunable_is_initialized
+                0x0000000000011ec0                __GI___tunable_set_val
+                0x0000000000011ee0                __GI___tunables_init
+                0x0000000000012330                __GI___tunables_print
+                0x0000000000012450                __tunable_get_default
+                0x0000000000012450                __GI___tunable_get_default
+                0x00000000000124a0                __tunable_get_val
+                0x00000000000124a0                __GI___tunable_get_val
+                0x0000000000012520                _dl_check_map_versions
+                0x0000000000012d90                _dl_check_all_versions
+                0x0000000000012e00                _dl_write
+                0x0000000000012e10                _dl_cache_libcmp
+                0x00000000000134d0                _dl_load_cache_lookup
+                0x0000000000013840                _dl_unload_cache
+                0x0000000000013aa0                _dl_cet_open_check
+                0x0000000000013b40                _dl_cet_setup_features
+                0x0000000000013bb0                _dl_cet_check
+                0x00000000000167b0                __x86_cpu_features
+                0x00000000000167e0                _dl_x86_init_cpu_features
+                0x0000000000016800                _dl_x86_get_cpu_features
+                0x0000000000016810                _dl_tlsdesc_return
+                0x0000000000016820                _dl_tlsdesc_undefweak
+                0x0000000000016840                _dl_tlsdesc_dynamic_fxsave
+                0x0000000000016900                _dl_tlsdesc_dynamic_xsave
+                0x0000000000016a10                _dl_tlsdesc_dynamic_xsavec
+                0x0000000000016b10                __tls_get_addr
+                0x0000000000016b60                _dl_make_tlsdesc_dynamic
+                0x0000000000016e00                _dl_unmap
+                0x0000000000016e80                _dl_audit_activity_map
+                0x0000000000016f10                _dl_audit_activity_nsid
+                0x0000000000016f50                _dl_audit_objsearch
+                0x0000000000017000                _dl_audit_objopen
+                0x00000000000170d0                _dl_audit_objclose
+                0x0000000000017180                _dl_audit_preinit
+                0x0000000000017200                _dl_audit_symbind_alt
+                0x0000000000017200                __GI__dl_audit_symbind_alt
+                0x00000000000173b0                _dl_audit_symbind
+                0x0000000000017660                _dl_audit_pltenter
+                0x0000000000017860                _dl_audit_pltexit
+                0x0000000000017a40                _dl_diagnostics_print_string
+                0x0000000000017ac0                _dl_diagnostics_print_labeled_string
+                0x0000000000017b10                _dl_diagnostics_print_labeled_value
+                0x0000000000017b30                _dl_print_diagnostics
+                0x0000000000018890                _dl_diagnostics_cpu
+                0x0000000000019060                _dl_diagnostics_kernel
+                0x0000000000019120                _dl_next_ld_env_entry
+                0x0000000000019170                unsetenv
+                0x00000000000192a0                _dl_important_hwcaps
+                0x0000000000019620                _dl_hwcaps_subdirs_active
+                0x00000000000196e0                _dl_hwcaps_split
+                0x0000000000019780                _dl_hwcaps_contains
+                0x0000000000019840                _dl_hwcaps_split_masked
+                0x00000000000198f0                __rtld_libc_freeres
+                0x0000000000019a50                __rtld_malloc_init_stubs
+                0x0000000000019a90                __sigjmp_save
+                0x0000000000019aa0                __strerror_r
+                0x0000000000019b60                __GI___libc_fatal
+                0x0000000000019b60                __libc_fatal
+                0x0000000000019b80                __GI___chk_fail
+                0x0000000000019b80                __chk_fail
+                0x0000000000019ba0                __rtld_malloc_is_complete
+                0x0000000000019cb0                __rtld_malloc_init_real
+                0x0000000000019da0                _itoa
+                0x0000000000019de0                __strsep
+                0x0000000000019de0                strsep
+                0x0000000000019de0                __strsep_g
+                0x0000000000019e40                __rtld_mutex_init
+                0x0000000000019f10                _dl_start_profile
+                0x000000000001a6c0                __GI__dl_mcount
+                0x000000000001a6c0                _dl_mcount
+                0x000000000001aa90                _dl_tunable_set_hwcaps
+                0x000000000001b540                _dl_tunable_set_x86_ibt
+                0x000000000001b5d0                _dl_tunable_set_x86_shstk
+                0x000000000001b660                _dl_sysdep_start
+                0x000000000001b720                _dl_sysdep_start_cleanup
+                0x000000000001b730                _dl_show_auxv
+                0x000000000001b910                _dl_usage
+                0x000000000001b960                _dl_version
+                0x000000000001b980                _dl_help
+                0x000000000001bc50                _start
+                0x000000000001bc58                _dl_start_user
+                0x000000000001cdf0                handle_preload_list
+                0x0000000000020a60                __brk
+                0x0000000000020a60                brk
+                0x0000000000020a90                __getcwd
+                0x0000000000020a90                getcwd
+                0x0000000000021080                openat64
+                0x00000000000210c0                __alloc_dir
+                0x0000000000021190                __opendir
+                0x0000000000021190                opendir
+                0x0000000000021220                sbrk
+                0x0000000000021220                __sbrk
+ *fill*         0x00000000000212a4        0xc 
+ .text          0x00000000000212b0       0xd6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+                0x0000000000021350                __libc_check_standard_fds
+ .text          0x0000000000021386        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ *fill*         0x0000000000021386        0xa 
+ .text          0x0000000000021390       0x2a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+                0x0000000000021390                __closedir
+                0x0000000000021390                closedir
+ *fill*         0x00000000000213ba        0x6 
+ .text          0x00000000000213c0       0x9e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+                0x00000000000213c0                fdopendir
+                0x00000000000213c0                __fdopendir
+ *fill*         0x000000000002145e        0x2 
+ .text          0x0000000000021460       0xe6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+                0x0000000000021460                readdir
+                0x0000000000021460                __readdir64
+                0x0000000000021460                __readdir
+                0x0000000000021460                readdir64
+ *fill*         0x0000000000021546        0xa 
+ .text          0x0000000000021550       0x2c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+                0x0000000000021550                rewinddir
+                0x0000000000021550                __rewinddir
+ *fill*         0x000000000002157c        0x4 
+ .text          0x0000000000021580       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+                0x0000000000021580                getdents64
+                0x0000000000021580                __getdents64
+ .text          0x00000000000215b0       0x7b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+                0x00000000000215b0                _dl_addr_inside_object
+ *fill*         0x000000000002162b        0x5 
+ .text          0x0000000000021630        0xb /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+                0x0000000000021630                __profile_frequency
+ *fill*         0x000000000002163b        0x5 
+ .text          0x0000000000021640       0xf7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+                0x0000000000021690                __profil
+                0x0000000000021690                profil
+ *fill*         0x0000000000021737        0x9 
+ .text          0x0000000000021740       0x26 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+                0x0000000000021740                access
+                0x0000000000021740                __access
+ *fill*         0x0000000000021766        0xa 
+ .text          0x0000000000021770       0x26 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+                0x0000000000021770                __GI___fstat64
+                0x0000000000021770                fstat64
+                0x0000000000021770                fstat
+                0x0000000000021770                __fstat64
+                0x0000000000021770                __fstat
+ *fill*         0x0000000000021796        0xa 
+ .text          0x00000000000217a0       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+                0x00000000000217a0                fstatat
+                0x00000000000217a0                __fstatat
+                0x00000000000217a0                fstatat64
+                0x00000000000217a0                __fstatat64
+                0x00000000000217a0                __GI___fstatat
+                0x00000000000217a0                __GI___fstatat64
+ *fill*         0x00000000000217ce        0x2 
+ .text          0x00000000000217d0       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+                0x00000000000217d0                __lseek64
+                0x00000000000217d0                lseek
+                0x00000000000217d0                __libc_lseek64
+                0x00000000000217d0                __lseek
+                0x00000000000217d0                __libc_lseek
+                0x00000000000217d0                lseek64
+ *fill*         0x00000000000217f8        0x8 
+ .text          0x0000000000021800       0x19 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+                0x0000000000021800                __lstat64
+                0x0000000000021800                lstat
+                0x0000000000021800                lstat64
+                0x0000000000021800                __GI___lstat64
+                0x0000000000021800                __lstat
+ *fill*         0x0000000000021819        0x7 
+ .text          0x0000000000021820       0x66 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+                0x0000000000021820                __openat64
+                0x0000000000021820                __libc_openat64
+                0x0000000000021820                __openat
+                0x0000000000021820                openat
+ *fill*         0x0000000000021886        0xa 
+ .text          0x0000000000021890       0x16 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+                0x0000000000021890                stat64
+                0x0000000000021890                __stat
+                0x0000000000021890                __stat64
+                0x0000000000021890                stat
+                0x0000000000021890                __GI___stat64
+ *fill*         0x00000000000218a6        0xa 
+ .text          0x00000000000218b0       0x26 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+                0x00000000000218b0                __GI___close_nocancel
+ *fill*         0x00000000000218d6        0xa 
+ .text          0x00000000000218e0        0xc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+                0x00000000000218e0                __GI___close_nocancel_nostatus
+ *fill*         0x00000000000218ec        0x4 
+ .text          0x00000000000218f0       0xde /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+                0x00000000000218f0                __fcntl64_nocancel
+                0x00000000000218f0                __GI___fcntl64_nocancel
+                0x0000000000021970                __fcntl64_nocancel_adjusted
+ *fill*         0x00000000000219ce        0x2 
+ .text          0x00000000000219d0       0x76 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+                0x00000000000219d0                __GI___open_nocancel
+                0x00000000000219d0                __open_nocancel
+                0x00000000000219d0                __GI___open64_nocancel
+                0x00000000000219d0                __open64_nocancel
+ *fill*         0x0000000000021a46        0xa 
+ .text          0x0000000000021a50       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+                0x0000000000021a50                __GI___pread64_nocancel
+                0x0000000000021a50                __pread64_nocancel
+ .text          0x0000000000021a80       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+                0x0000000000021a80                __read_nocancel
+                0x0000000000021a80                __GI___read_nocancel
+ *fill*         0x0000000000021aa8        0x8 
+ .text          0x0000000000021ab0       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+                0x0000000000021ab0                __GI___write_nocancel
+                0x0000000000021ab0                __write_nocancel
+ *fill*         0x0000000000021ad8        0x8 
+ .text          0x0000000000021ae0       0xaf /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+                0x0000000000021ae0                __libc_scratch_buffer_set_array_size
+ *fill*         0x0000000000021b8f        0x1 
+ .text          0x0000000000021b90       0x47 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+                0x0000000000021b90                __fd_to_filename
+ *fill*         0x0000000000021bd7        0x9 
+ .text          0x0000000000021be0       0xa1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+                0x0000000000021be0                __mmap
+                0x0000000000021be0                mmap
+                0x0000000000021be0                __mmap64
+                0x0000000000021be0                mmap64
+ *fill*         0x0000000000021c81        0xf 
+ .text          0x0000000000021c90       0x24 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+                0x0000000000021c90                __mprotect
+                0x0000000000021c90                __GI___mprotect
+                0x0000000000021c90                __GI_mprotect
+                0x0000000000021c90                mprotect
+ *fill*         0x0000000000021cb4        0xc 
+ .text          0x0000000000021cc0       0x24 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+                0x0000000000021cc0                munmap
+                0x0000000000021cc0                __GI___munmap
+                0x0000000000021cc0                __GI_munmap
+                0x0000000000021cc0                __munmap
+ *fill*         0x0000000000021ce4        0xc 
+ .text          0x0000000000021cf0       0xbf /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+                0x0000000000021cf0                __is_decorate_maps_enabled
+                0x0000000000021d60                __set_vma_name
+ *fill*         0x0000000000021daf        0x1 
+ .text          0x0000000000021db0       0xf8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+                0x0000000000021db0                __lll_lock_wait_private
+                0x0000000000021e10                __lll_lock_wait
+                0x0000000000021e70                __lll_lock_wake_private
+                0x0000000000021e90                __lll_lock_wake
+ *fill*         0x0000000000021ea8        0x8 
+ .text          0x0000000000021eb0       0x27 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+                0x0000000000021eb0                _Exit
+                0x0000000000021eb0                __GI__exit
+                0x0000000000021eb0                _exit
+ *fill*         0x0000000000021ed7        0x9 
+ .text          0x0000000000021ee0        0xc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+                0x0000000000021ee0                __getpid
+                0x0000000000021ee0                getpid
+                0x0000000000021ee0                __GI_getpid
+                0x0000000000021ee0                __GI___getpid
+ *fill*         0x0000000000021eec        0x4 
+ .text          0x0000000000021ef0       0x24 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+                0x0000000000021ef0                uname
+                0x0000000000021ef0                __GI_uname
+                0x0000000000021ef0                __uname
+                0x0000000000021ef0                __GI___uname
+ .text          0x0000000000021f14        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ *fill*         0x0000000000021f14        0xc 
+ .text          0x0000000000021f20       0x5e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+                0x0000000000021f20                __sigsetjmp
+                0x0000000000021f20                __GI___sigsetjmp
+ *fill*         0x0000000000021f7e        0x2 
+ .text          0x0000000000021f80       0xae /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+                0x0000000000021f80                __longjmp
+ *fill*         0x000000000002202e        0x2 
+ .text          0x0000000000022030      0x1b7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+                0x0000000000022050                __libc_sigaction
+ *fill*         0x00000000000221e7        0x9 
+ .text          0x00000000000221f0      0x140 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+                0x00000000000221f0                _itoa_word
+                0x00000000000222e0                _fitoa_word
+ .text          0x0000000000022330        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .text          0x0000000000022330       0xa5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+                0x0000000000022330                getenv
+ *fill*         0x00000000000223d5        0xb 
+ .text          0x00000000000223e0      0x323 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+                0x00000000000223e0                memchr
+                0x00000000000223e0                __memchr
+ *fill*         0x0000000000022703       0x1d 
+ .text          0x0000000000022720      0x2d0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+                0x0000000000022720                bcmp
+                0x0000000000022720                memcmp
+ .text          0x00000000000229f0      0x1f1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+                0x00000000000229f0                mempcpy
+                0x00000000000229f0                __mempcpy
+                0x0000000000022a00                memmove
+                0x0000000000022a00                memcpy
+ *fill*         0x0000000000022be1        0xf 
+ .text          0x0000000000022bf0       0xd9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+                0x0000000000022bf0                memset
+ *fill*         0x0000000000022cc9        0x7 
+ .text          0x0000000000022cd0      0x6c0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+                0x0000000000022cd0                stpcpy
+                0x0000000000022cd0                __stpcpy
+ .text          0x0000000000023390      0x22a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+                0x0000000000023390                index
+                0x0000000000023390                strchr
+ *fill*         0x00000000000235ba        0x6 
+ .text          0x00000000000235c0     0x1449 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+                0x00000000000235c0                strcmp
+ *fill*         0x0000000000024a09        0x7 
+ .text          0x0000000000024a10      0x167 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+                0x0000000000024a10                strcspn
+ *fill*         0x0000000000024b77        0x9 
+ .text          0x0000000000024b80       0x49 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+                0x0000000000024b80                __strdup
+                0x0000000000024b80                strdup
+ *fill*         0x0000000000024bc9        0x7 
+ .text          0x0000000000024bd0        0x9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+                0x0000000000024bd0                strerrorname_np
+ *fill*         0x0000000000024bd9        0x7 
+ .text          0x0000000000024be0      0x19c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+                0x0000000000024be0                strlen
+ *fill*         0x0000000000024d7c        0x4 
+ .text          0x0000000000024d80     0x1859 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+                0x0000000000024d80                strncmp
+ *fill*         0x00000000000265d9        0x7 
+ .text          0x00000000000265e0      0x218 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+                0x00000000000265e0                __strnlen
+                0x00000000000265e0                strnlen
+ *fill*         0x00000000000267f8        0x8 
+ .text          0x0000000000026800      0x20a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+                0x0000000000026800                __strchrnul
+                0x0000000000026800                strchrnul
+ *fill*         0x0000000000026a0a        0x6 
+ .text          0x0000000000026a10       0x26 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+                0x0000000000026a10                setitimer
+                0x0000000000026a10                __setitimer
+ *fill*         0x0000000000026a36        0xa 
+ .text          0x0000000000026a40       0x33 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+                0x0000000000026a40                __get_errname
+ *(.gnu.warning)
+
+.text.unlikely  0x0000000000000000      0xf11
+ .text.unlikely
+                0x0000000000000000      0xef2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000916                __GI___assert_fail
+                0x0000000000000916                __assert_fail
+                0x0000000000000983                __GI___assert_perror_fail
+                0x0000000000000983                __assert_perror_fail
+ .text.unlikely
+                0x0000000000000ef2       0x1f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+
+.text.evex512   0x0000000000000000      0x3fd
+ .text.evex512  0x0000000000000000      0x3fd /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                _dl_runtime_profile_avx512
+
+.text.avx       0x0000000000000000      0x3ef
+ .text.avx      0x0000000000000000      0x3ef /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                _dl_runtime_profile_avx
+
+.text.compat    0x0000000000000000        0x5
+ .text.compat   0x0000000000000000        0x5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                __rtld_version_placeholder_1
+                0x0000000000000000                __rtld_version_placeholder@GLIBC_2.34
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x0000000000000000     0x1a15
+ *(.rodata)
+ .rodata        0x0000000000000000     0x139e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .rodata        0x000000000000139e       0x80 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ *fill*         0x000000000000141e        0x2 
+ .rodata        0x0000000000001420       0x40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .rodata        0x0000000000001460       0x40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .rodata        0x00000000000014a0      0x575 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.rodata.str1.1  0x0000000000000000     0x196e
+ .rodata.str1.1
+                0x0000000000000000     0x1939 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .rodata.str1.1
+                0x0000000000001939       0x14 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .rodata.str1.1
+                0x000000000000194d       0x21 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+
+.rodata.str1.16
+                0x0000000000000000      0x571
+ .rodata.str1.16
+                0x0000000000000000      0x555 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000390                _dl_hwcaps_subdirs
+                0x00000000000003f0                __GI__itoa_lower_digits
+                0x00000000000003f0                _itoa_lower_digits
+ *fill*         0x0000000000000555        0xb 
+ .rodata.str1.16
+                0x0000000000000560       0x11 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+
+.rodata.str1.8  0x0000000000000000     0x31ff
+ .rodata.str1.8
+                0x0000000000000000     0x31c1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ *fill*         0x00000000000031c1        0x7 
+ .rodata.str1.8
+                0x00000000000031c8       0x37 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+
+.rodata.str1.32
+                0x0000000000000000       0x85
+ .rodata.str1.32
+                0x0000000000000000       0x5b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ *fill*         0x000000000000005b        0x5 
+ .rodata.str1.32
+                0x0000000000000060       0x25 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+                0x0000000000000060                __GI__itoa_upper_digits
+
+.rodata.cst4    0x0000000000000000        0x8
+ .rodata.cst4   0x0000000000000000        0x8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000004                __rseq_flags
+
+.rodata.cst16   0x0000000000000000       0x50
+ .rodata.cst16  0x0000000000000000       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+
+.rodata.cst2    0x0000000000000000        0x2
+ .rodata.cst2   0x0000000000000000        0x2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+
+.rodata.cst8    0x0000000000000000        0x8
+ .rodata.cst8   0x0000000000000000        0x8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x0000000000000000     0x4c14
+ *(.eh_frame)
+ .eh_frame      0x0000000000000000     0x3ef0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                                       0x3f78 (size before relaxing)
+ .eh_frame      0x0000000000003ef0       0x68 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .eh_frame      0x0000000000003f58       0x38 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .eh_frame      0x0000000000003f90       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .eh_frame      0x0000000000003fd8       0x68 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .eh_frame      0x0000000000004040       0x38 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .eh_frame      0x0000000000004078       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .eh_frame      0x00000000000040a8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .eh_frame      0x00000000000040d8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .eh_frame      0x0000000000004108       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .eh_frame      0x0000000000004150       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .eh_frame      0x0000000000004180       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .eh_frame      0x00000000000041b0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .eh_frame      0x00000000000041e0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .eh_frame      0x0000000000004210       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .eh_frame      0x0000000000004240       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .eh_frame      0x0000000000004270       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .eh_frame      0x00000000000042a0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .eh_frame      0x00000000000042d0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .eh_frame      0x0000000000004300       0x40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .eh_frame      0x0000000000004340       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .eh_frame      0x0000000000004370       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .eh_frame      0x00000000000043a0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .eh_frame      0x00000000000043d0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .eh_frame      0x0000000000004400       0x58 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .eh_frame      0x0000000000004458       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .eh_frame      0x00000000000044a8       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .eh_frame      0x00000000000044f0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .eh_frame      0x0000000000004520       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .eh_frame      0x0000000000004550       0x70 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .eh_frame      0x00000000000045c0       0x70 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .eh_frame      0x0000000000004630       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .eh_frame      0x0000000000004660       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .eh_frame      0x0000000000004690       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .eh_frame      0x00000000000046c0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .eh_frame      0x00000000000046f0       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .eh_frame      0x0000000000004738       0xc8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+                                         0xd0 (size before relaxing)
+ .eh_frame      0x0000000000004800       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .eh_frame      0x0000000000004850       0x78 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .eh_frame      0x00000000000048c8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .eh_frame      0x00000000000048f8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .eh_frame      0x0000000000004928       0x40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .eh_frame      0x0000000000004968       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .eh_frame      0x0000000000004998       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .eh_frame      0x00000000000049c8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .eh_frame      0x00000000000049f8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .eh_frame      0x0000000000004a28       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .eh_frame      0x0000000000004a78       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .eh_frame      0x0000000000004ac8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .eh_frame      0x0000000000004af8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .eh_frame      0x0000000000004b28       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .eh_frame      0x0000000000004b58       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .eh_frame      0x0000000000004b88       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .eh_frame      0x0000000000004bb8       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .eh_frame      0x0000000000004be8       0x2c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+                                         0x30 (size before relaxing)
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x0000000000000000      0x84c
+ *(.data)
+ .data          0x0000000000000000      0x848 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                _rtld_global
+                0x0000000000000000                _rtld_local
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .data          0x0000000000000848        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .data          0x0000000000000848        0x4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .data          0x000000000000084c        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.data.rel.ro    0x0000000000000000     0x1880
+ .data.rel.ro   0x0000000000000000     0x1880 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000050                __rtld_search_dirs
+                0x0000000000000080                __rtld_env_path_list
+                0x0000000000000090                _dl_tls_initial_modid_limit
+                0x0000000000001448                __GI___rseq_size
+                0x0000000000001448                _rseq_size
+                0x0000000000001448                __rseq_size
+                0x0000000000001450                __rseq_offset
+                0x0000000000001450                __GI___rseq_offset
+                0x0000000000001450                _rseq_offset
+                0x0000000000001458                __rtld_realloc
+                0x0000000000001460                __rtld_malloc
+                0x0000000000001468                __rtld_free
+                0x0000000000001470                __rtld_calloc
+                0x0000000000001478                ___rtld_mutex_unlock
+                0x0000000000001480                ___rtld_mutex_lock
+                0x0000000000001488                _dl_random
+                0x0000000000001490                __libc_stack_end
+                0x0000000000001490                __GI___libc_stack_end
+                0x0000000000001498                __GI___libc_enable_secure
+                0x0000000000001498                __libc_enable_secure
+                0x00000000000014b0                __pointer_chk_guard_local
+                0x00000000000014b8                __GI__dl_argv
+                0x00000000000014b8                _dl_argv
+                0x00000000000014c0                _dl_argc
+                0x00000000000014e0                _rtld_global_ro
+                0x00000000000014e0                _rtld_local_ro
+
+.data.rel.ro.local
+                0x0000000000000000       0x28
+ .data.rel.ro.local
+                0x0000000000000000       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000000                __x86_cpu_features_p
+
+.data1
+ *(.data1)
+
+.bss            0x0000000000000000      0xa80
+ *(.bss)
+ .bss           0x0000000000000000      0xa40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+                0x0000000000000020                _r_debug_array
+                0x00000000000002f8                __GI__r_debug
+                0x00000000000002f8                _r_debug_extended
+                0x00000000000002f8                _r_debug
+                0x0000000000000370                _dl_tls_threads_in_update
+                0x0000000000000378                _rseq_align
+                0x0000000000000380                __nptl_initial_report_events
+                0x0000000000000380                __GI___nptl_initial_report_events
+                0x00000000000003b8                _dl_x86_features_tlsdesc_state_size
+                0x00000000000003c0                _dl_hwcaps_priorities_length
+                0x00000000000003c8                _dl_hwcaps_priorities
+                0x0000000000000420                __rtld_tls_init_tp_called
+                0x0000000000000440                _dl_rtld_auditstate
+                0x0000000000000540                _dl_rtld_map
+                0x0000000000000a38                __curbrk
+ .bss           0x0000000000000a40        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .bss           0x0000000000000a40        0x4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+                0x0000000000000a40                rtld_errno
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .bss           0x0000000000000a44        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ *fill*         0x0000000000000a44        0x4 
+ .bss           0x0000000000000a48       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .bss           0x0000000000000a68        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .bss           0x0000000000000a68       0x18 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+                0x0000000000000a68                __environ_counter
+                0x0000000000000a70                __environ_array_list
+                0x0000000000000a78                _environ
+                0x0000000000000a78                __environ
+                0x0000000000000a78                environ
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .bss           0x0000000000000a80        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.lbss
+ *(.lbss)
+
+.lrodata
+ *(.lrodata)
+
+.ldata
+ *(.ldata)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000     0x11ca
+ *(.comment)
+ .comment       0x0000000000000000      0xa9a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .comment       0x0000000000000a9a       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .comment       0x0000000000000ac8       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .comment       0x0000000000000af6       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .comment       0x0000000000000b24       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .comment       0x0000000000000b52       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .comment       0x0000000000000b80       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .comment       0x0000000000000bae       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .comment       0x0000000000000bdc       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .comment       0x0000000000000c0a       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .comment       0x0000000000000c38       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .comment       0x0000000000000c66       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .comment       0x0000000000000c94       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .comment       0x0000000000000cc2       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .comment       0x0000000000000cf0       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .comment       0x0000000000000d1e       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .comment       0x0000000000000d4c       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .comment       0x0000000000000d7a       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .comment       0x0000000000000da8       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .comment       0x0000000000000dd6       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .comment       0x0000000000000e04       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .comment       0x0000000000000e32       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .comment       0x0000000000000e60       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .comment       0x0000000000000e8e       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .comment       0x0000000000000ebc       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .comment       0x0000000000000eea       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .comment       0x0000000000000f18       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .comment       0x0000000000000f46       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .comment       0x0000000000000f74       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .comment       0x0000000000000fa2       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .comment       0x0000000000000fd0       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .comment       0x0000000000000ffe       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .comment       0x000000000000102c       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .comment       0x000000000000105a       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .comment       0x0000000000001088       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .comment       0x00000000000010b6       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .comment       0x00000000000010e4       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .comment       0x0000000000001112       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .comment       0x0000000000001140       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .comment       0x000000000000116e       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .comment       0x000000000000119c       0x2e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .note.GNU-stack
+                0x0000000000000000        0x0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000     0x1830
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000      0xda0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_aranges
+                0x0000000000000da0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_aranges
+                0x0000000000000dd0       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_aranges
+                0x0000000000000df0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_aranges
+                0x0000000000000e20       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_aranges
+                0x0000000000000e50       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_aranges
+                0x0000000000000e80       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_aranges
+                0x0000000000000eb0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_aranges
+                0x0000000000000ee0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_aranges
+                0x0000000000000f10       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_aranges
+                0x0000000000000f40       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_aranges
+                0x0000000000000f70       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_aranges
+                0x0000000000000fa0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_aranges
+                0x0000000000000fd0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_aranges
+                0x0000000000001000       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_aranges
+                0x0000000000001030       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_aranges
+                0x0000000000001060       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_aranges
+                0x0000000000001090       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_aranges
+                0x00000000000010c0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_aranges
+                0x00000000000010f0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_aranges
+                0x0000000000001120       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_aranges
+                0x0000000000001150       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_aranges
+                0x0000000000001180       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_aranges
+                0x00000000000011b0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_aranges
+                0x00000000000011e0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_aranges
+                0x0000000000001210       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_aranges
+                0x0000000000001240       0x40 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_aranges
+                0x0000000000001280       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_aranges
+                0x00000000000012b0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_aranges
+                0x00000000000012e0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_aranges
+                0x0000000000001310       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_aranges
+                0x0000000000001340       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_aranges
+                0x0000000000001370       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_aranges
+                0x00000000000013a0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_aranges
+                0x00000000000013d0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_aranges
+                0x0000000000001400       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_aranges
+                0x0000000000001420       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_aranges
+                0x0000000000001450       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_aranges
+                0x0000000000001480       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_aranges
+                0x00000000000014b0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_aranges
+                0x00000000000014e0       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_aranges
+                0x0000000000001500       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_aranges
+                0x0000000000001530       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_aranges
+                0x0000000000001560       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_aranges
+                0x0000000000001590       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_aranges
+                0x00000000000015c0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_aranges
+                0x00000000000015f0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_aranges
+                0x0000000000001620       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_aranges
+                0x0000000000001650       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_aranges
+                0x0000000000001680       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_aranges
+                0x00000000000016b0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_aranges
+                0x00000000000016e0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_aranges
+                0x0000000000001710       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_aranges
+                0x0000000000001740       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_aranges
+                0x0000000000001770       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_aranges
+                0x00000000000017a0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_aranges
+                0x00000000000017d0       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_aranges
+                0x0000000000001800       0x30 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000    0xa0054
+ *(.debug_info)
+ .debug_info    0x0000000000000000    0x940d2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_info    0x00000000000940d2      0x4d5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_info    0x00000000000945a7       0xa6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_info    0x000000000009464d      0x250 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_info    0x000000000009489d      0x40d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_info    0x0000000000094caa      0x3f6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_info    0x00000000000950a0      0x1c3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_info    0x0000000000095263      0x196 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_info    0x00000000000953f9      0xb08 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_info    0x0000000000095f01     0x1eb5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_info    0x0000000000097db6      0xb5e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_info    0x0000000000098914      0x158 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_info    0x0000000000098a6c      0x2da /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_info    0x0000000000098d46      0x415 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_info    0x000000000009915b      0x18e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_info    0x00000000000992e9      0x2b6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_info    0x000000000009959f      0x263 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_info    0x0000000000099802      0x2b4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_info    0x0000000000099ab6      0x12d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_info    0x0000000000099be3      0x104 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_info    0x0000000000099ce7      0x597 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_info    0x000000000009a27e      0x253 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_info    0x000000000009a4d1      0x1dc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_info    0x000000000009a6ad      0x1a0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_info    0x000000000009a84d      0x1a5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_info    0x000000000009a9f2      0x3ba /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_info    0x000000000009adac      0x214 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_info    0x000000000009afc0     0x2393 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_info    0x000000000009d353       0x6a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_info    0x000000000009d3bd       0x6a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_info    0x000000000009d427      0x579 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_info    0x000000000009d9a0      0x5e7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_info    0x000000000009df87      0x11e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_info    0x000000000009e0a5       0x6a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_info    0x000000000009e10f       0x6a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_info    0x000000000009e179      0x157 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_info    0x000000000009e2d0       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_info    0x000000000009e318       0x3b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_info    0x000000000009e353      0x612 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_info    0x000000000009e965      0x1d0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_info    0x000000000009eb35       0x7d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_info    0x000000000009ebb2      0x1f1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_info    0x000000000009eda3       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_info    0x000000000009edf0       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_info    0x000000000009ee3d       0x6d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_info    0x000000000009eeaa       0x3b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_info    0x000000000009eee5       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_info    0x000000000009ef32       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_info    0x000000000009ef7f       0x3b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_info    0x000000000009efba      0x1f3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_info    0x000000000009f1ad      0x1ec /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_info    0x000000000009f399       0xd7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_info    0x000000000009f470       0x3b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_info    0x000000000009f4ab       0x3b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_info    0x000000000009f4e6       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_info    0x000000000009f533       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_info    0x000000000009f580      0x22c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_info    0x000000000009f7ac      0x8a8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_abbrev   0x0000000000000000    0x15678
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000    0x11eb1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_abbrev  0x0000000000011eb1      0x1bb /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_abbrev  0x000000000001206c       0x48 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_abbrev  0x00000000000120b4      0x19c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_abbrev  0x0000000000012250      0x194 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_abbrev  0x00000000000123e4      0x212 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_abbrev  0x00000000000125f6      0x10e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_abbrev  0x0000000000012704       0xc7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_abbrev  0x00000000000127cb      0x215 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_abbrev  0x00000000000129e0      0x315 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_abbrev  0x0000000000012cf5      0x2df /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_abbrev  0x0000000000012fd4       0xb6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_abbrev  0x000000000001308a       0xf8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_abbrev  0x0000000000013182      0x19b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_abbrev  0x000000000001331d       0xc6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_abbrev  0x00000000000133e3       0xfa /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_abbrev  0x00000000000134dd      0x125 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_abbrev  0x0000000000013602       0xfa /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_abbrev  0x00000000000136fc       0xa3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_abbrev  0x000000000001379f       0x93 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_abbrev  0x0000000000013832      0x202 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_abbrev  0x0000000000013a34      0x119 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_abbrev  0x0000000000013b4d       0xda /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_abbrev  0x0000000000013c27       0xcf /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_abbrev  0x0000000000013cf6       0xd6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_abbrev  0x0000000000013dcc      0x24c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_abbrev  0x0000000000014018      0x148 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_abbrev  0x0000000000014160      0x401 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_abbrev  0x0000000000014561       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_abbrev  0x0000000000014589       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_abbrev  0x00000000000145b1      0x1ec /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_abbrev  0x000000000001479d      0x1be /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_abbrev  0x000000000001495b       0x9b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_abbrev  0x00000000000149f6       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_abbrev  0x0000000000014a1e       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_abbrev  0x0000000000014a46       0xb9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_abbrev  0x0000000000014aff       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_abbrev  0x0000000000014b27       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_abbrev  0x0000000000014b4f      0x1d6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_abbrev  0x0000000000014d25       0xfc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_abbrev  0x0000000000014e21       0x5f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_abbrev  0x0000000000014e80      0x109 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_abbrev  0x0000000000014f89       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_abbrev  0x0000000000014fb1       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_abbrev  0x0000000000014fd9       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_abbrev  0x0000000000015001       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_abbrev  0x0000000000015029       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_abbrev  0x0000000000015051       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_abbrev  0x0000000000015079       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_abbrev  0x00000000000150a1      0x113 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_abbrev  0x00000000000151b4      0x15c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_abbrev  0x0000000000015310       0x9c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_abbrev  0x00000000000153ac       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_abbrev  0x00000000000153d4       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_abbrev  0x00000000000153fc       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_abbrev  0x0000000000015424       0x28 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_abbrev  0x000000000001544c      0x10f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_abbrev  0x000000000001555b      0x11d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_line     0x0000000000000000    0x25b8a
+ *(.debug_line)
+ .debug_line    0x0000000000000000    0x2221b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_line    0x000000000002221b      0x130 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_line    0x000000000002234b       0x3f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_line    0x000000000002238a       0xdb /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_line    0x0000000000022465      0x134 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_line    0x0000000000022599      0x198 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_line    0x0000000000022731       0xb9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_line    0x00000000000227ea       0xb2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_line    0x000000000002289c       0xfe /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_line    0x000000000002299a      0x119 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_line    0x0000000000022ab3      0x222 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_line    0x0000000000022cd5       0x8d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_line    0x0000000000022d62       0xb0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_line    0x0000000000022e12       0xc5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_line    0x0000000000022ed7       0xa3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_line    0x0000000000022f7a       0x81 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_line    0x0000000000022ffb       0xe1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_line    0x00000000000230dc       0x81 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_line    0x000000000002315d       0x8b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_line    0x00000000000231e8       0x5e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_line    0x0000000000023246      0x182 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_line    0x00000000000233c8       0xcd /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_line    0x0000000000023495       0xb3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_line    0x0000000000023548       0xaa /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_line    0x00000000000235f2       0xaa /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_line    0x000000000002369c      0x18c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_line    0x0000000000023828       0xd3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_line    0x00000000000238fb      0x241 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_line    0x0000000000023b3c       0x51 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_line    0x0000000000023b8d       0x51 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_line    0x0000000000023bde      0x142 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_line    0x0000000000023d20      0x18b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_line    0x0000000000023eab       0x8b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_line    0x0000000000023f36       0x4f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_line    0x0000000000023f85       0x51 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_line    0x0000000000023fd6       0x63 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_line    0x0000000000024039       0x62 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_line    0x000000000002409b       0x7c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_line    0x0000000000024117      0x1d7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_line    0x00000000000242ee      0x13d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_line    0x000000000002442b       0x3f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_line    0x000000000002446a      0x139 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_line    0x00000000000245a3      0x119 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_line    0x00000000000246bc      0x139 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_line    0x00000000000247f5       0xdc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_line    0x00000000000248d1       0x98 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_line    0x0000000000024969      0x1c9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_line    0x0000000000024b32       0xd2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_line    0x0000000000024c04      0x491 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_line    0x0000000000025095      0x191 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_line    0x0000000000025226       0xb2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_line    0x00000000000252d8       0x5d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_line    0x0000000000025335       0x98 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_line    0x00000000000253cd      0x527 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_line    0x00000000000258f4       0x9c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_line    0x0000000000025990       0xcc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_line    0x0000000000025a5c       0xb0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_line    0x0000000000025b0c       0x7e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000    0x64687
+ *(.debug_str)
+ .debug_str     0x0000000000000000    0x5989f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_str     0x000000000005989f      0x3bd /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_str     0x0000000000059c5c      0x1dc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_str     0x0000000000059e38      0x284 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_str     0x000000000005a0bc      0x3b0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_str     0x000000000005a46c      0x331 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_str     0x000000000005a79d      0x24a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_str     0x000000000005a9e7      0x22f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_str     0x000000000005ac16      0x94c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_str     0x000000000005b562     0x1540 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_str     0x000000000005caa2      0x6f4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_str     0x000000000005d196      0x20e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_str     0x000000000005d3a4      0x326 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_str     0x000000000005d6ca      0x351 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_str     0x000000000005da1b      0x22c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_str     0x000000000005dc47      0x30c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_str     0x000000000005df53      0x2a4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_str     0x000000000005e1f7      0x30a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_str     0x000000000005e501      0x21b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_str     0x000000000005e71c      0x21b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_str     0x000000000005e937      0x308 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_str     0x000000000005ec3f      0x2ad /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_str     0x000000000005eeec      0x26c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_str     0x000000000005f158      0x247 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_str     0x000000000005f39f      0x249 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_str     0x000000000005f5e8      0x2b5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_str     0x000000000005f89d      0x22e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_str     0x000000000005facb     0x19b3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_str     0x000000000006147e       0x91 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_str     0x000000000006150f       0x89 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_str     0x0000000000061598      0xab6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_str     0x000000000006204e      0x2ab /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_str     0x00000000000622f9      0x20c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_str     0x0000000000062505       0x8a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_str     0x000000000006258f       0x86 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_str     0x0000000000062615      0x240 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_str     0x0000000000062855       0x76 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_str     0x00000000000628cb       0x66 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_str     0x0000000000062931      0x44f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_str     0x0000000000062d80      0x1d7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_str     0x0000000000062f57      0x15d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_str     0x00000000000630b4      0x234 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_str     0x00000000000632e8       0x85 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_str     0x000000000006336d       0x81 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_str     0x00000000000633ee       0x98 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_str     0x0000000000063486       0x8a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_str     0x0000000000063510       0x8f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_str     0x000000000006359f       0x82 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_str     0x0000000000063621       0x7c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_str     0x000000000006369d      0x1e3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_str     0x0000000000063880      0x1f9 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_str     0x0000000000063a79      0x1a4 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_str     0x0000000000063c1d       0x7c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_str     0x0000000000063c99       0x7d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_str     0x0000000000063d16       0x87 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_str     0x0000000000063d9d       0x8b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_str     0x0000000000063e28      0x2bc /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_str     0x00000000000640e4      0x5a3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+                0x0000000000000000     0xf60e
+ *(.debug_line_str)
+ .debug_line_str
+                0x0000000000000000     0xbc5a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_line_str
+                0x000000000000bc5a      0x15d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_line_str
+                0x000000000000bdb7       0x89 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errno.os)
+ .debug_line_str
+                0x000000000000be40      0x182 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_line_str
+                0x000000000000bfc2      0x1ed /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_line_str
+                0x000000000000c1af      0x1ab /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_line_str
+                0x000000000000c35a      0x176 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_line_str
+                0x000000000000c4d0      0x131 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_line_str
+                0x000000000000c601      0x1c1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_line_str
+                0x000000000000c7c2      0x2df /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-prof-freq.os)
+ .debug_line_str
+                0x000000000000caa1      0x2d6 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_line_str
+                0x000000000000cd77       0xc0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_line_str
+                0x000000000000ce37      0x130 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_line_str
+                0x000000000000cf67      0x136 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_line_str
+                0x000000000000d09d       0xeb /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_line_str
+                0x000000000000d188      0x133 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_line_str
+                0x000000000000d2bb      0x127 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_line_str
+                0x000000000000d3e2      0x130 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_line_str
+                0x000000000000d512       0xd8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_line_str
+                0x000000000000d5ea       0xe0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_line_str
+                0x000000000000d6ca      0x159 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_line_str
+                0x000000000000d823      0x118 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_line_str
+                0x000000000000d93b      0x138 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_line_str
+                0x000000000000da73      0x12f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_line_str
+                0x000000000000dba2      0x132 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_line_str
+                0x000000000000dcd4      0x128 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_line_str
+                0x000000000000ddfc      0x118 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_line_str
+                0x000000000000df14      0x2f0 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_line_str
+                0x000000000000e204       0x53 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mprotect.os)
+ .debug_line_str
+                0x000000000000e257       0x53 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-munmap.os)
+ .debug_line_str
+                0x000000000000e2aa      0x1cf /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_line_str
+                0x000000000000e479       0xc1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_line_str
+                0x000000000000e53a       0xc3 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_line_str
+                0x000000000000e5fd       0x54 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getpid.os)
+ .debug_line_str
+                0x000000000000e651       0x54 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-uname.os)
+ .debug_line_str
+                0x000000000000e6a5      0x104 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-environ.os)
+ .debug_line_str
+                0x000000000000e7a9       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setjmp.os)
+ .debug_line_str
+                0x000000000000e7f6       0x50 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-__longjmp.os)
+ .debug_line_str
+                0x000000000000e846      0x229 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_line_str
+                0x000000000000ea6f       0xb5 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_line_str
+                0x000000000000eb24       0xb8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-itoa-udigits.os)
+ .debug_line_str
+                0x000000000000ebdc      0x122 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_line_str
+                0x000000000000ecfe       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memchr.os)
+ .debug_line_str
+                0x000000000000ed67       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memcmp.os)
+ .debug_line_str
+                0x000000000000edd0       0x6b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memmove.os)
+ .debug_line_str
+                0x000000000000ee3b       0x77 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-memset.os)
+ .debug_line_str
+                0x000000000000eeb2       0x73 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stpcpy.os)
+ .debug_line_str
+                0x000000000000ef25       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchr.os)
+ .debug_line_str
+                0x000000000000ef8e       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcmp.os)
+ .debug_line_str
+                0x000000000000eff7      0x127 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_line_str
+                0x000000000000f11e       0xde /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_line_str
+                0x000000000000f1fc       0xad /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_line_str
+                0x000000000000f2a9       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strlen.os)
+ .debug_line_str
+                0x000000000000f312       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strncmp.os)
+ .debug_line_str
+                0x000000000000f37b       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strnlen.os)
+ .debug_line_str
+                0x000000000000f3e4       0x69 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strchrnul.os)
+ .debug_line_str
+                0x000000000000f44d      0x11a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_line_str
+                0x000000000000f567       0xa7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_loclists
+                0x0000000000000000    0x28bd1
+ *(.debug_loclists)
+ .debug_loclists
+                0x0000000000000000    0x2744c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_loclists
+                0x000000000002744c       0xa2 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-check_fds.os)
+ .debug_loclists
+                0x00000000000274ee       0x46 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-closedir.os)
+ .debug_loclists
+                0x0000000000027534       0x4d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fdopendir.os)
+ .debug_loclists
+                0x0000000000027581      0x16b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_loclists
+                0x00000000000276ec       0x25 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-rewinddir.os)
+ .debug_loclists
+                0x0000000000027711       0xeb /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_loclists
+                0x00000000000277fc      0x16b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-dl-addr-obj.os)
+ .debug_loclists
+                0x0000000000027967      0x110 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-profil.os)
+ .debug_loclists
+                0x0000000000027a77       0x2c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_loclists
+                0x0000000000027aa3       0x2c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_loclists
+                0x0000000000027acf       0x92 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstatat64.os)
+ .debug_loclists
+                0x0000000000027b61       0x34 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_loclists
+                0x0000000000027b95       0x3e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lstat64.os)
+ .debug_loclists
+                0x0000000000027bd3       0x85 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_loclists
+                0x0000000000027c58       0x3e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-stat64.os)
+ .debug_loclists
+                0x0000000000027c96       0x24 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_loclists
+                0x0000000000027cba       0x14 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel_nostatus.os)
+ .debug_loclists
+                0x0000000000027cce      0x248 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_loclists
+                0x0000000000027f16       0xd1 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_loclists
+                0x0000000000027fe7       0x52 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_loclists
+                0x0000000000028039       0x34 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_loclists
+                0x000000000002806d       0x34 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_loclists
+                0x00000000000280a1      0x115 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_loclists
+                0x00000000000281b6       0xab /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_loclists
+                0x0000000000028261      0x1a8 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_loclists
+                0x0000000000028409      0x135 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_loclists
+                0x000000000002853e      0x18c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_loclists
+                0x00000000000286ca       0x2b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_loclists
+                0x00000000000286f5       0xd7 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_loclists
+                0x00000000000287cc      0x153 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_fitoa_word.os)
+ .debug_loclists
+                0x000000000002891f       0x96 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_loclists
+                0x00000000000289b5      0x14c /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strcspn.os)
+ .debug_loclists
+                0x0000000000028b01       0x6a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strdup.os)
+ .debug_loclists
+                0x0000000000028b6b       0x1e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-strerrorname_np.os)
+ .debug_loclists
+                0x0000000000028b89       0x34 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_loclists
+                0x0000000000028bbd       0x14 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+                0x0000000000000000     0x5df7
+ *(.debug_rnglists)
+ .debug_rnglists
+                0x0000000000000000     0x5b41 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/dl-allobjs.os
+ .debug_rnglists
+                0x0000000000005b41       0x3e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-readdir64.os)
+ .debug_rnglists
+                0x0000000000005b7f       0x1d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getdents64.os)
+ .debug_rnglists
+                0x0000000000005b9c       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-access.os)
+ .debug_rnglists
+                0x0000000000005baf       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fstat64.os)
+ .debug_rnglists
+                0x0000000000005bc2       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lseek64.os)
+ .debug_rnglists
+                0x0000000000005bd5       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-openat64.os)
+ .debug_rnglists
+                0x0000000000005be8       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-close_nocancel.os)
+ .debug_rnglists
+                0x0000000000005bfb       0x3a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fcntl_nocancel.os)
+ .debug_rnglists
+                0x0000000000005c35       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-open64_nocancel.os)
+ .debug_rnglists
+                0x0000000000005c48       0x1d /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-pread64_nocancel.os)
+ .debug_rnglists
+                0x0000000000005c65       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-read_nocancel.os)
+ .debug_rnglists
+                0x0000000000005c78       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-write_nocancel.os)
+ .debug_rnglists
+                0x0000000000005c8b       0x1f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-scratch_buffer_set_array_size.os)
+ .debug_rnglists
+                0x0000000000005caa       0x36 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-fd_to_filename.os)
+ .debug_rnglists
+                0x0000000000005ce0       0x20 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-mmap64.os)
+ .debug_rnglists
+                0x0000000000005d00       0x1e /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setvmaname.os)
+ .debug_rnglists
+                0x0000000000005d1e       0x2f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-lowlevellock.os)
+ .debug_rnglists
+                0x0000000000005d4d       0x1a /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-_exit.os)
+ .debug_rnglists
+                0x0000000000005d67       0x3f /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-libc_sigaction.os)
+ .debug_rnglists
+                0x0000000000005da6       0x2b /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-getenv.os)
+ .debug_rnglists
+                0x0000000000005dd1       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-setitimer.os)
+ .debug_rnglists
+                0x0000000000005de4       0x13 /home/sebuns/workspace/ModuledMalloc/glibc/build/elf/rtld-libc.a(rtld-errname.os)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(/home/sebuns/workspace/ModuledMalloc/glibc/build/elf/librtld.os elf64-x86-64)

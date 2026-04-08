@@ -1,0 +1,19 @@
+/home/sebuns/workspace/ModuledMalloc/glibc/build/mathvec/svml_d_log_data.o: \
+ ../sysdeps/x86_64/fpu/svml_d_log_data.S ../include/stdc-predef.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h \
+ ../include/libc-symbols.h ../include/libc-misc.h \
+ /home/sebuns/workspace/ModuledMalloc/glibc/build/config.h \
+ ../sysdeps/generic/libc-symver.h ../include/libc-diag.h \
+ ../sysdeps/generic/symbol-hacks.h \
+ /usr/lib/gcc/x86_64-linux-gnu/13/include/cet.h \
+ ../sysdeps/x86_64/fpu/svml_d_log_data.h
+../include/stdc-predef.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/libc-modules.h:
+../include/libc-symbols.h:
+../include/libc-misc.h:
+/home/sebuns/workspace/ModuledMalloc/glibc/build/config.h:
+../sysdeps/generic/libc-symver.h:
+../include/libc-diag.h:
+../sysdeps/generic/symbol-hacks.h:
+/usr/lib/gcc/x86_64-linux-gnu/13/include/cet.h:
+../sysdeps/x86_64/fpu/svml_d_log_data.h:
