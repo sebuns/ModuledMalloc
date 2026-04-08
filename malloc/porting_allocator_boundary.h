@@ -116,10 +116,10 @@ porting_allocator_boundary_assess (enum porting_allocator_lane lane,
 static __always_inline void *
 porting_allocator_dispatch_stub (enum porting_allocator_lane lane, size_t bytes)
 {
-  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_malloc != 0)
+  if (lane == PORTING_ALLOCATOR_JEMALLOC)
     return __porting_jemalloc_malloc (bytes);
 
-  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_malloc != 0)
+  if (lane == PORTING_ALLOCATOR_TCMALLOC)
     return __porting_tcmalloc_malloc (bytes);
 
   return 0;
@@ -129,10 +129,10 @@ static __always_inline void *
 porting_allocator_dispatch_realloc_stub (enum porting_allocator_lane lane,
                                          void *oldmem, size_t bytes)
 {
-  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_realloc != 0)
+  if (lane == PORTING_ALLOCATOR_JEMALLOC)
     return __porting_jemalloc_realloc (oldmem, bytes);
 
-  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_realloc != 0)
+  if (lane == PORTING_ALLOCATOR_TCMALLOC)
     return __porting_tcmalloc_realloc (oldmem, bytes);
 
   return 0;
@@ -142,10 +142,10 @@ static __always_inline void *
 porting_allocator_dispatch_calloc_stub (enum porting_allocator_lane lane,
                                         size_t n, size_t elem_size)
 {
-  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_calloc != 0)
+  if (lane == PORTING_ALLOCATOR_JEMALLOC)
     return __porting_jemalloc_calloc (n, elem_size);
 
-  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_calloc != 0)
+  if (lane == PORTING_ALLOCATOR_TCMALLOC)
     return __porting_tcmalloc_calloc (n, elem_size);
 
   return 0;
@@ -155,10 +155,10 @@ static __always_inline void *
 porting_allocator_dispatch_memalign_stub (enum porting_allocator_lane lane,
                                           size_t alignment, size_t bytes)
 {
-  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_memalign != 0)
+  if (lane == PORTING_ALLOCATOR_JEMALLOC)
     return __porting_jemalloc_memalign (alignment, bytes);
 
-  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_memalign != 0)
+  if (lane == PORTING_ALLOCATOR_TCMALLOC)
     return __porting_tcmalloc_memalign (alignment, bytes);
 
   return 0;
@@ -168,10 +168,10 @@ static __always_inline int
 porting_allocator_dispatch_free_stub (enum porting_allocator_lane lane,
                                       void *mem)
 {
-  if (lane == PORTING_ALLOCATOR_JEMALLOC && __porting_jemalloc_free != 0)
+  if (lane == PORTING_ALLOCATOR_JEMALLOC)
     return __porting_jemalloc_free (mem);
 
-  if (lane == PORTING_ALLOCATOR_TCMALLOC && __porting_tcmalloc_free != 0)
+  if (lane == PORTING_ALLOCATOR_TCMALLOC)
     return __porting_tcmalloc_free (mem);
 
   return 0;

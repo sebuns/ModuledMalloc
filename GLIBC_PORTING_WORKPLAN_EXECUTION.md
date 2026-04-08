@@ -27,6 +27,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 11. `step11: extend bridge surface to free/realloc/calloc/memalign`
    - Extended bridge contract/providers and added disabled hook entrypoints for
      `__libc_free`, `__libc_realloc`, `__libc_calloc`, and `__libc_memalign`.
+12. `step12: add concrete backend shim dispatch`
+   - Replaced always-null placeholder behavior with shim dispatch that calls
+     optional weak backend symbols when present and safely falls back when absent.
 
 ## State classification
 
@@ -39,6 +42,6 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 
 ## Next patch boundary
 
-The next commit should replace placeholder providers with a concrete backend
-implementation for one lane (jemalloc or tcmalloc) and validate behavior under
+The next commit should implement one concrete lane backend provider (jemalloc or
+tcmalloc) that satisfies the shim symbol set and validate behavior under
 `GLIBC_PORTING_ENABLE=1` with allocator lane switching.

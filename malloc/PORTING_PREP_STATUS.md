@@ -34,9 +34,11 @@ The codebase is now in a "backend-bridge-entry" state:
   - `__porting_tcmalloc_memalign`
   - `__porting_jemalloc_calloc`
   - `__porting_tcmalloc_calloc`
-- placeholder providers now exist in glibc:
+- bridge shim providers now exist in glibc:
   - `malloc/porting_backend_bridge.c`
-- if symbols are absent, dispatch returns null and behavior remains unchanged
+- shim behavior:
+  - if backend symbols are absent, dispatch returns null and behavior remains unchanged
+  - if backend symbols are present and return handled values, hook can use bridge path
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
@@ -61,3 +63,14 @@ The codebase is now in a "backend-bridge-entry" state:
   - `__porting_tcmalloc_memalign(size_t, size_t)`
   - `__porting_jemalloc_calloc(size_t, size_t)`
   - `__porting_tcmalloc_calloc(size_t, size_t)`
+- Optional backend symbols consumed by shim:
+  - `__porting_backend_jemalloc_malloc(size_t)`
+  - `__porting_backend_jemalloc_free(void *)`
+  - `__porting_backend_jemalloc_realloc(void *, size_t)`
+  - `__porting_backend_jemalloc_memalign(size_t, size_t)`
+  - `__porting_backend_jemalloc_calloc(size_t, size_t)`
+  - `__porting_backend_tcmalloc_malloc(size_t)`
+  - `__porting_backend_tcmalloc_free(void *)`
+  - `__porting_backend_tcmalloc_realloc(void *, size_t)`
+  - `__porting_backend_tcmalloc_memalign(size_t, size_t)`
+  - `__porting_backend_tcmalloc_calloc(size_t, size_t)`

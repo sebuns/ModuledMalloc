@@ -3290,6 +3290,7 @@ __libc_malloc (size_t bytes)
       struct porting_boundary_check_result chk;
       struct porting_hook_observation obs;
       void *bridge_ret = 0;
+      (void) dsp;
       if (porting_allocator_lane_is_active (lane))
         {
           (void) porting_allocator_boundary_assess (lane, &chk);
