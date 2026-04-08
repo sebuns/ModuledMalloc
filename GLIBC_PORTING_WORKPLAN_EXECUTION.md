@@ -33,6 +33,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 13. `step13: add hook reentry guard for bridge path`
    - Added guard logic to prevent recursive hook re-entry across malloc/free/
      realloc/calloc/memalign bridge entrypoints.
+14. `step14: add jemalloc passthrough concrete provider`
+   - Added first concrete lane backend provider symbols for jemalloc in
+     passthrough mode to validate bridge wiring without changing allocator policy.
 
 ## State classification
 
@@ -45,6 +48,6 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 
 ## Next patch boundary
 
-The next commit should implement one concrete lane backend provider (jemalloc or
-tcmalloc) that satisfies the shim symbol set and validate behavior under
-`GLIBC_PORTING_ENABLE=1` with allocator lane switching.
+The next commit should add lane-specific behavioral assertions/tests (or
+instrumentation) for passthrough mode and then start replacing passthrough
+paths with real jemalloc integration primitives.

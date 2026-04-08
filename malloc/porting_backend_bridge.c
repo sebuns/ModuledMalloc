@@ -3,6 +3,7 @@
    wiring lands. */
 
 #include <stddef.h>
+#include <stdlib.h>
 
 /* Optional backend entrypoints.
    Real backend wiring can provide any subset of these symbols. */
@@ -22,6 +23,34 @@ extern void *__porting_backend_tcmalloc_memalign (size_t, size_t)
   __attribute__ ((weak));
 extern int __porting_backend_jemalloc_free (void *) __attribute__ ((weak));
 extern int __porting_backend_tcmalloc_free (void *) __attribute__ ((weak));
+
+extern void *__libc_malloc (size_t);
+extern void *__libc_realloc (void *, size_t);
+extern void *__libc_calloc (size_t, size_t);
+extern void *__libc_memalign (size_t, size_t);
+extern void __libc_free (void *);
+
+static int
+porting_bridge_streq (const char *a, const char *b)
+{
+  if (a == 0 || b == 0)
+    return 0;
+  while (*a != '\0' && *b != '\0')
+    {
+      if (*a != *b)
+        return 0;
+      ++a;
+      ++b;
+    }
+  return *a == '\0' && *b == '\0';
+}
+
+static int
+porting_jemalloc_passthrough_enabled (void)
+{
+  const char *v = getenv ("GLIBC_PORTING_JEMALLOC_PROVIDER");
+  return porting_bridge_streq (v, "passthrough");
+}
 
 void *
 __porting_jemalloc_malloc (size_t bytes)
@@ -101,4 +130,47 @@ __porting_tcmalloc_free (void *mem)
   if (__porting_backend_tcmalloc_free != 0)
     return __porting_backend_tcmalloc_free (mem);
   return 0;
+}
+
+/* First concrete lane provider: jemalloc passthrough.
+   This validates bridge wiring while preserving allocator behavior. */
+void *
+__porting_backend_jemalloc_malloc (size_t bytes)
+{
+  if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  return __libc_malloc (bytes);
+}
+
+void *
+__porting_backend_jemalloc_realloc (void *oldmem, size_t bytes)
+{
+  if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  return __libc_realloc (oldmem, bytes);
+}
+
+void *
+__porting_backend_jemalloc_calloc (size_t n, size_t elem_size)
+{
+  if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  return __libc_calloc (n, elem_size);
+}
+
+void *
+__porting_backend_jemalloc_memalign (size_t alignment, size_t bytes)
+{
+  if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  return __libc_memalign (alignment, bytes);
+}
+
+int
+__porting_backend_jemalloc_free (void *mem)
+{
+  if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  __libc_free (mem);
+  return 1;
 }

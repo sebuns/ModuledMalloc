@@ -40,6 +40,9 @@ The codebase is now in a "backend-bridge-entry" state:
   - if backend symbols are absent, dispatch returns null and behavior remains unchanged
   - if backend symbols are present and return handled values, hook can use bridge path
   - hook path has a reentry guard to prevent recursive bridge dispatch loops
+  - jemalloc lane has first concrete in-tree provider mode:
+    - `GLIBC_PORTING_JEMALLOC_PROVIDER=passthrough`
+    - provider delegates to glibc native `__libc_*` path (wiring validation mode)
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
@@ -75,3 +78,12 @@ The codebase is now in a "backend-bridge-entry" state:
   - `__porting_backend_tcmalloc_realloc(void *, size_t)`
   - `__porting_backend_tcmalloc_memalign(size_t, size_t)`
   - `__porting_backend_tcmalloc_calloc(size_t, size_t)`
+
+## Wiring validation mode
+
+- To validate end-to-end bridge path without replacing allocator internals:
+  - `GLIBC_PORTING_ENABLE=1`
+  - `GLIBC_PORTING_ALLOCATOR=jemalloc`
+  - `GLIBC_PORTING_JEMALLOC_PROVIDER=passthrough`
+- In this mode, jemalloc lane bridge symbols are resolved and exercised, but
+  allocation behavior still delegates to native glibc allocation functions.
