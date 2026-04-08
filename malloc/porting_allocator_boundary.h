@@ -33,14 +33,36 @@ struct porting_boundary_check_result
 };
 
 static __always_inline int
+porting_streq (const char *a, const char *b)
+{
+  if (a == 0 || b == 0)
+    return 0;
+
+  while (*a != '\0' && *b != '\0')
+    {
+      if (*a != *b)
+        return 0;
+      ++a;
+      ++b;
+    }
+  return *a == '\0' && *b == '\0';
+}
+
+static __always_inline int
 porting_allocator_hook_enabled (void)
 {
-  return 0;
+  const char *v = getenv ("GLIBC_PORTING_ENABLE");
+  return porting_streq (v, "1");
 }
 
 static __always_inline enum porting_allocator_lane
 porting_allocator_selected_lane (void)
 {
+  const char *v = getenv ("GLIBC_PORTING_ALLOCATOR");
+  if (porting_streq (v, "jemalloc"))
+    return PORTING_ALLOCATOR_JEMALLOC;
+  if (porting_streq (v, "tcmalloc"))
+    return PORTING_ALLOCATOR_TCMALLOC;
   return PORTING_ALLOCATOR_NONE;
 }
 
