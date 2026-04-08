@@ -36,6 +36,9 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 14. `step14: add jemalloc passthrough concrete provider`
    - Added first concrete lane backend provider symbols for jemalloc in
      passthrough mode to validate bridge wiring without changing allocator policy.
+15. `step15: add tcmalloc passthrough and lane hit instrumentation`
+   - Added symmetric tcmalloc passthrough provider and lane-level bridge hit
+     counters for wiring-path observability.
 
 ## State classification
 
@@ -48,6 +51,5 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
 
 ## Next patch boundary
 
-The next commit should add lane-specific behavioral assertions/tests (or
-instrumentation) for passthrough mode and then start replacing passthrough
-paths with real jemalloc integration primitives.
+The next commit should replace passthrough providers with allocator-specific
+integration primitives and validate ABI/lock/sysdeps behavior under real paths.

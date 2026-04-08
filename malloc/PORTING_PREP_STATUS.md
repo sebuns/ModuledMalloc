@@ -43,6 +43,10 @@ The codebase is now in a "backend-bridge-entry" state:
   - jemalloc lane has first concrete in-tree provider mode:
     - `GLIBC_PORTING_JEMALLOC_PROVIDER=passthrough`
     - provider delegates to glibc native `__libc_*` path (wiring validation mode)
+  - tcmalloc lane has symmetric passthrough mode:
+    - `GLIBC_PORTING_TCMALLOC_PROVIDER=passthrough`
+    - provider delegates to glibc native `__libc_*` path (wiring validation mode)
+  - bridge hit counters are tracked per lane in shim layer (internal instrumentation)
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
@@ -87,3 +91,7 @@ The codebase is now in a "backend-bridge-entry" state:
   - `GLIBC_PORTING_JEMALLOC_PROVIDER=passthrough`
 - In this mode, jemalloc lane bridge symbols are resolved and exercised, but
   allocation behavior still delegates to native glibc allocation functions.
+- Equivalent tcmalloc validation mode:
+  - `GLIBC_PORTING_ENABLE=1`
+  - `GLIBC_PORTING_ALLOCATOR=tcmalloc`
+  - `GLIBC_PORTING_TCMALLOC_PROVIDER=passthrough`

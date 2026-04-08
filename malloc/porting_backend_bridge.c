@@ -52,9 +52,20 @@ porting_jemalloc_passthrough_enabled (void)
   return porting_bridge_streq (v, "passthrough");
 }
 
+static int
+porting_tcmalloc_passthrough_enabled (void)
+{
+  const char *v = getenv ("GLIBC_PORTING_TCMALLOC_PROVIDER");
+  return porting_bridge_streq (v, "passthrough");
+}
+
+static unsigned long __porting_bridge_hits_jemalloc;
+static unsigned long __porting_bridge_hits_tcmalloc;
+
 void *
 __porting_jemalloc_malloc (size_t bytes)
 {
+  __porting_bridge_hits_jemalloc++;
   if (__porting_backend_jemalloc_malloc != 0)
     return __porting_backend_jemalloc_malloc (bytes);
   return 0;
@@ -63,6 +74,7 @@ __porting_jemalloc_malloc (size_t bytes)
 void *
 __porting_tcmalloc_malloc (size_t bytes)
 {
+  __porting_bridge_hits_tcmalloc++;
   if (__porting_backend_tcmalloc_malloc != 0)
     return __porting_backend_tcmalloc_malloc (bytes);
   return 0;
@@ -71,6 +83,7 @@ __porting_tcmalloc_malloc (size_t bytes)
 void *
 __porting_jemalloc_realloc (void *oldmem, size_t bytes)
 {
+  __porting_bridge_hits_jemalloc++;
   if (__porting_backend_jemalloc_realloc != 0)
     return __porting_backend_jemalloc_realloc (oldmem, bytes);
   return 0;
@@ -79,6 +92,7 @@ __porting_jemalloc_realloc (void *oldmem, size_t bytes)
 void *
 __porting_tcmalloc_realloc (void *oldmem, size_t bytes)
 {
+  __porting_bridge_hits_tcmalloc++;
   if (__porting_backend_tcmalloc_realloc != 0)
     return __porting_backend_tcmalloc_realloc (oldmem, bytes);
   return 0;
@@ -87,6 +101,7 @@ __porting_tcmalloc_realloc (void *oldmem, size_t bytes)
 void *
 __porting_jemalloc_calloc (size_t n, size_t elem_size)
 {
+  __porting_bridge_hits_jemalloc++;
   if (__porting_backend_jemalloc_calloc != 0)
     return __porting_backend_jemalloc_calloc (n, elem_size);
   return 0;
@@ -95,6 +110,7 @@ __porting_jemalloc_calloc (size_t n, size_t elem_size)
 void *
 __porting_tcmalloc_calloc (size_t n, size_t elem_size)
 {
+  __porting_bridge_hits_tcmalloc++;
   if (__porting_backend_tcmalloc_calloc != 0)
     return __porting_backend_tcmalloc_calloc (n, elem_size);
   return 0;
@@ -103,6 +119,7 @@ __porting_tcmalloc_calloc (size_t n, size_t elem_size)
 void *
 __porting_jemalloc_memalign (size_t alignment, size_t bytes)
 {
+  __porting_bridge_hits_jemalloc++;
   if (__porting_backend_jemalloc_memalign != 0)
     return __porting_backend_jemalloc_memalign (alignment, bytes);
   return 0;
@@ -111,6 +128,7 @@ __porting_jemalloc_memalign (size_t alignment, size_t bytes)
 void *
 __porting_tcmalloc_memalign (size_t alignment, size_t bytes)
 {
+  __porting_bridge_hits_tcmalloc++;
   if (__porting_backend_tcmalloc_memalign != 0)
     return __porting_backend_tcmalloc_memalign (alignment, bytes);
   return 0;
@@ -119,6 +137,7 @@ __porting_tcmalloc_memalign (size_t alignment, size_t bytes)
 int
 __porting_jemalloc_free (void *mem)
 {
+  __porting_bridge_hits_jemalloc++;
   if (__porting_backend_jemalloc_free != 0)
     return __porting_backend_jemalloc_free (mem);
   return 0;
@@ -127,6 +146,7 @@ __porting_jemalloc_free (void *mem)
 int
 __porting_tcmalloc_free (void *mem)
 {
+  __porting_bridge_hits_tcmalloc++;
   if (__porting_backend_tcmalloc_free != 0)
     return __porting_backend_tcmalloc_free (mem);
   return 0;
@@ -170,6 +190,49 @@ int
 __porting_backend_jemalloc_free (void *mem)
 {
   if (!porting_jemalloc_passthrough_enabled ())
+    return 0;
+  __libc_free (mem);
+  return 1;
+}
+
+/* Second concrete lane provider: tcmalloc passthrough.
+   Symmetric with jemalloc passthrough for lane-level wiring validation. */
+void *
+__porting_backend_tcmalloc_malloc (size_t bytes)
+{
+  if (!porting_tcmalloc_passthrough_enabled ())
+    return 0;
+  return __libc_malloc (bytes);
+}
+
+void *
+__porting_backend_tcmalloc_realloc (void *oldmem, size_t bytes)
+{
+  if (!porting_tcmalloc_passthrough_enabled ())
+    return 0;
+  return __libc_realloc (oldmem, bytes);
+}
+
+void *
+__porting_backend_tcmalloc_calloc (size_t n, size_t elem_size)
+{
+  if (!porting_tcmalloc_passthrough_enabled ())
+    return 0;
+  return __libc_calloc (n, elem_size);
+}
+
+void *
+__porting_backend_tcmalloc_memalign (size_t alignment, size_t bytes)
+{
+  if (!porting_tcmalloc_passthrough_enabled ())
+    return 0;
+  return __libc_memalign (alignment, bytes);
+}
+
+int
+__porting_backend_tcmalloc_free (void *mem)
+{
+  if (!porting_tcmalloc_passthrough_enabled ())
     return 0;
   __libc_free (mem);
   return 1;
