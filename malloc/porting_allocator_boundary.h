@@ -143,6 +143,14 @@ porting_allocator_dispatch_result_valid (void *ptr)
 }
 
 static __always_inline int
+porting_allocator_should_return_bridge (enum porting_allocator_lane lane,
+                                        void *ptr)
+{
+  return porting_allocator_lane_is_active (lane)
+         && porting_allocator_dispatch_result_valid (ptr);
+}
+
+static __always_inline int
 porting_allocator_observation_valid (enum porting_allocator_lane lane,
                                      const struct porting_hook_observation *obs)
 {

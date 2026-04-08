@@ -3300,7 +3300,8 @@ __libc_malloc (size_t bytes)
       (void) porting_allocator_observation_valid (lane, &obs);
       (void) obs;
       (void) porting_allocator_lane_name (lane);
-      (void) bridge_ret;
+      if (__glibc_unlikely (porting_allocator_should_return_bridge (lane, bridge_ret)))
+        return bridge_ret;
     }
 
 #if USE_TCACHE

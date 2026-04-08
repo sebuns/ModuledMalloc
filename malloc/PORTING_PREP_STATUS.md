@@ -24,6 +24,8 @@ The codebase is now in a "backend-bridge-entry" state:
 - placeholder providers now exist in glibc:
   - `malloc/porting_backend_bridge.c`
 - if symbols are absent, dispatch returns null and behavior remains unchanged
+- if a backend provider later returns non-null, hook path can return bridge result
+  (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
 ## Next step (intentionally not done yet)
 
