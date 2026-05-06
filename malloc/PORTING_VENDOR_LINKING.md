@@ -1,0 +1,59 @@
+# Vendor allocator linking (ModuledMalloc / bridge `native` mode)
+
+This doc is for **experimenters** wiring optional jemalloc/tcmalloc symbols into the
+same link unit as `libc.so` so weak references in `malloc/porting_backend_bridge.c`
+resolve. Default glibc builds are unchanged.
+
+## Prerequisites
+
+- Working glibc build flow per `INSTALL` (out-of-tree build directory).
+- Bridge providers use **`GLIBC_PORTING_*_PROVIDER=native`** (see `PORTING_PREP_STATUS.md`).
+- Understand that loading two malloc implementations incorrectly can corrupt memory.
+  Prefer **static PIC archives** and controlled test harnesses first.
+
+## Mechanism
+
+`Makerules` links `libc.so` with `LDLIBS-c.so` appended to the shared link line.
+You override or extend this from the **build directory** via `configparms`
+(see top-level `INSTALL`: *"create a `configparms` in your build directory"*).
+
+Example variable (already wired in upstream `Makerules`):
+
+- `LDLIBS-c.so` — extra `.a`/`-l` arguments consumed when linking `libc.so`.
+
+Copy lines from `malloc/configparms.porting.example` into your **build directory**
+`configparms`, using **absolute paths** to vendor archives.
+
+## jemalloc (typical)
+
+1. Build jemalloc as **PIC static** with the public prefix you intend to match
+   (`je_malloc`, etc.). Your object must export the same symbols the bridge weak-imports.
+2. Add to build-dir `configparms`:
+
+   ```makefile
+   JEMALLOC_PIC_A := /absolute/path/to/libjemalloc_pic.a
+   LDLIBS-c.so += -Wl,--whole-archive $(JEMALLOC_PIC_A) -Wl,--no-whole-archive
+   ```
+
+   `--whole-archive` pulls archive members even if “unreferenced” from libc’s POV,
+   which matters for allocator entrypoints used only via weak aliases.
+
+3. Rebuild libc; run your Phase 5 / smaller smoke tests before wider QA.
+
+## tcmalloc
+
+Upstream tcmalloc C++ internals expose `TCMallocInternalMalloc` etc. (`tcmalloc.cc`).
+Linking often requires **C++ runtime** and compatible ABIs — treat as **research-grade**
+inside `libc.so`. Prefer out-of-process or `dlopen` test harnesses unless you own the
+full toolchain story.
+
+## Symbol/version script
+
+Adding new DT_NEEDED dependencies or exporting extra symbols may conflict with distro
+`libc.map` / ABI baselines. Expect to adjust version scripts and policy — not covered here.
+
+## See also
+
+- `malloc/PORTING_PREP_STATUS.md` — runtime env matrix.
+- `malloc/configparms.porting.example` — paste-ready comments.
+- `artifacts/auto-run-20260421/phase-7-next-native-wiring.md` — phase checklist.

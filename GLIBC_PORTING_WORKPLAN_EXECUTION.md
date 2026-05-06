@@ -46,17 +46,35 @@ This file tracks the clean commit stack in `works/porting-20260408-clean/glibc`.
    - `GLIBC_PORTING_SELFTEST=1` with hook + lane + matching passthrough runs a
      one-shot malloc family exercise on first `__libc_malloc` entry (hit
      counters observable via `__porting_bridge_hits`).
+18. `step18: add native weak-symbol provider slice (YOLO)`
+   - `GLIBC_PORTING_*_PROVIDER=native` dispatches through weak `je_*` (jemalloc)
+     and weak `TCMallocInternal*` (tcmalloc) when present at link time; otherwise
+     falls back to passthrough or NULL.
 
 ## State classification
 
 - Status: backend-wireable (hook gate + lane control + bridge providers + return path)
 - Runtime backend wiring:
-  - jemalloc: not connected
-  - tcmalloc: not connected
+  - jemalloc: optional native via weak `je_*` (requires link-time symbols)
+  - tcmalloc: optional native via weak `TCMallocInternal*` (requires link-time symbols)
 - Hook behavior:
   - disabled by default
 
 ## Next patch boundary
 
-The next commit should replace passthrough providers with allocator-specific
-integration primitives and validate ABI/lock/sysdeps behavior under real paths.
+Experiment path for link-time symbols: **`malloc/PORTING_VENDOR_LINKING.md`**
+(build-dir **`configparms`** + **`LDLIBS-c.so`**); Makefile-level integration remains
+optional. After a successful libc link with vendor PIC archives or `-l`, rerun Phase 5
+and ABI/lock/sysdeps validation under real allocator paths.
+
+## 2026-05-06 handoff validation
+
+- Inherited dirty step18 state and confirmed it is the native weak-symbol provider
+  slice plus vendor-linking documentation.
+- Build validation: `make -C build-step12` completed successfully.
+- Smoke validation under the built libc passed for:
+  - default hook-off malloc family path
+  - jemalloc passthrough lane with `GLIBC_PORTING_SELFTEST=1`
+  - tcmalloc passthrough lane with `GLIBC_PORTING_SELFTEST=1`
+- Native allocator linkage remains intentionally unvalidated until a real jemalloc
+  or tcmalloc artifact is linked through build-dir `configparms`.

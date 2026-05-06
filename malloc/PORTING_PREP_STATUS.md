@@ -56,10 +56,25 @@ The codebase is now in a "backend-bridge-entry" state:
 - if a backend provider later returns non-null, hook path can return bridge result
   (only when `GLIBC_PORTING_ENABLE=1` and allocator lane is active)
 
-## Next step (intentionally not done yet)
+## Native provider mode (YOLO slice, weak symbols)
 
-- Replace placeholder providers with real jemalloc/tcmalloc bridge implementations
+- Set `GLIBC_PORTING_JEMALLOC_PROVIDER=native` (with hook + lane jemalloc) to call
+  weak `je_malloc` / `je_free` / `je_realloc` / `je_calloc` / `je_memalign` or
+  `je_aligned_alloc` when those symbols resolve at **link** time. If unresolved,
+  behavior matches “disabled provider” (NULL) unless `passthrough` is selected instead.
+- Set `GLIBC_PORTING_TCMALLOC_PROVIDER=native` to call weak `TCMallocInternal*` entrypoints
+  from the tcmalloc tree when linked.
+- **Risk:** recursion or double-ownership if vendor malloc and glibc malloc are mixed
+  without a single allocator policy. Use only in controlled experiments.
+
+## Next step (build / policy)
+
+- Wire optional jemalloc/tcmalloc **objects or libraries** into the glibc link: primary
+  experiment path is **`configparms`** in the **build directory**
+  (**`LDLIBS-c.so`** per `Makerules`; see **`malloc/PORTING_VENDOR_LINKING.md`** and
+  **`malloc/configparms.porting.example`**). Makefile-level wiring remains optional policy.
 - Validate dispatch correctness (malloc/free/realloc/memalign/calloc) under lane switch
+  with native symbols **actually** linked.
 - Keep ABI/lock/sysdeps/error-path invariants intact while enabling controlled dispatch
 
 ## Backend contract reference
@@ -101,6 +116,9 @@ The codebase is now in a "backend-bridge-entry" state:
   - `GLIBC_PORTING_ENABLE=1`
   - `GLIBC_PORTING_ALLOCATOR=tcmalloc`
   - `GLIBC_PORTING_TCMALLOC_PROVIDER=passthrough`
+- Native weak-symbol mode (requires matching symbols at link time):
+  - jemalloc: `GLIBC_PORTING_JEMALLOC_PROVIDER=native`
+  - tcmalloc: `GLIBC_PORTING_TCMALLOC_PROVIDER=native`
 - Optional: add `GLIBC_PORTING_SELFTEST=1` to run a single malloc/realloc/free/calloc/memalign
   cycle on first allocation; `__porting_bridge_hits` for the active lane should be non-zero
   afterward (passthrough mode resets hits before the cycle).

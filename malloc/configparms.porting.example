@@ -1,0 +1,22 @@
+# Example snippets for glibc `configparms` (build directory only).
+# See INSTALL: create a file named `configparms` next to your build Makefile;
+# this repository file is NOT included automatically — copy lines manually.
+#
+# After `configure`, merge the variables you need into build-dir `configparms`,
+# then rebuild libc (e.g. `make libc` / full `make` per your workflow).
+
+# --- Optional vendor archives for ModuledMalloc bridge `native` providers ---
+# Bridge code uses weak je_* / TCMallocInternal*; linking a PIC .a satisfies
+# resolution without changing bridge sources. Expect ABI + policy review before
+# shipping.
+
+# Absolute path recommended (build dir relative paths confuse clean builds).
+# JEMALLOC_PIC_A := /abs/path/to/libjemalloc_pic.a
+# LDLIBS-c.so += -Wl,--whole-archive $(JEMALLOC_PIC_A) -Wl,--no-whole-archive
+
+# Shared jemalloc instead of archive (adds DT_NEEDED; distro policy sensitive):
+# LDLIBS-c.so += -Wl,--push-state,--as-needed -L/abs/path/jemalloc/lib -ljemalloc -Wl,--pop-state
+
+# tcmalloc is primarily C++; experimental links often use a prebuilt shared
+# library from the Google tcmalloc Bazel install — expert-only:
+# LDLIBS-c.so += -Wl,--push-state,--as-needed -L/abs/path/lib -ltcmalloc_minimal -Wl,--pop-state
