@@ -78,3 +78,29 @@ and ABI/lock/sysdeps validation under real allocator paths.
   - tcmalloc passthrough lane with `GLIBC_PORTING_SELFTEST=1`
 - Native allocator linkage remains intentionally unvalidated until a real jemalloc
   or tcmalloc artifact is linked through build-dir `configparms`.
+
+## 2026-05-07 Phase 7 jemalloc native-link experiment
+
+- Built the in-tree jemalloc copy as `lib/libjemalloc_pic.a` with `je_` public
+  symbols, static/PIC output, stats/prof/dss disabled, and
+  `je_cv_pthread_atfork=no`.
+- Link failure loop:
+  - First archive resolved into the libc link but failed on `atexit` and
+    `pthread_atfork` undefined references.
+  - Forcing `je_cv_pthread_atfork=no` removed `pthread_atfork`.
+  - Guarding jemalloc's stats-print registration with
+    `config_stats && opt_stats_print` removed the remaining `atexit` reference.
+- Linked jemalloc into `build-step12/libc.so` through build-dir `configparms`:
+  - `LDLIBS-c.so += -Wl,--whole-archive /home/sebuns/workspace/ModuledMalloc/works/porting-20260408-clean/jemalloc/lib/libjemalloc_pic.a -Wl,--no-whole-archive`
+- Validation:
+  - `make -C build-step12` completed successfully.
+  - `nm build-step12/libc.so` shows local `je_malloc`, `je_free`,
+    `je_realloc`, `je_calloc`, `je_memalign`, and `je_aligned_alloc`.
+  - Smoke passed with default hook-off path.
+  - Smoke passed with `GLIBC_PORTING_ENABLE=1`,
+    `GLIBC_PORTING_ALLOCATOR=jemalloc`,
+    `GLIBC_PORTING_JEMALLOC_PROVIDER=native`, and
+    `GLIBC_PORTING_SELFTEST=1`.
+- Remaining risk: this is still a controlled link/smoke experiment, not a full
+  allocator-policy proof. Fork/thread teardown, ABI export policy, and broader
+  malloc tests remain open.

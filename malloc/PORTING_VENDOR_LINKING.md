@@ -28,6 +28,39 @@ Copy lines from `malloc/configparms.porting.example` into your **build directory
 
 1. Build jemalloc as **PIC static** with the public prefix you intend to match
    (`je_malloc`, etc.). Your object must export the same symbols the bridge weak-imports.
+   For the in-tree jemalloc copy used during the 2026-05 Phase 7 experiment,
+   the working configuration was:
+
+   ```sh
+   ./autogen.sh \
+     --prefix=/home/sebuns/workspace/ModuledMalloc/works/porting-20260408-clean/jemalloc/build-porting-install \
+     --with-jemalloc-prefix=je_ \
+     --disable-shared \
+     --enable-static \
+     --disable-cxx \
+     --disable-stats \
+     --disable-prof \
+     --disable-dss \
+     --with-version=VERSION \
+     je_cv_pthread_atfork=no
+   make -j4
+   ```
+
+   Notes from the experiment:
+   - `je_cv_pthread_atfork=no` avoids pulling `pthread_atfork` into the `libc.so`
+     link unit.
+   - `--disable-stats` is not enough by itself for this checkout: `src/jemalloc.c`
+     also needed the stats-print atexit registration guarded as
+     `config_stats && opt_stats_print` so `libjemalloc_pic.a` had no `atexit`
+     undefined reference.
+   - Confirm before linking:
+
+     ```sh
+     nm -u --print-file-name lib/libjemalloc_pic.a | grep -E 'atexit|pthread_atfork'
+     nm -g --defined-only lib/libjemalloc_pic.a \
+       | grep -E ' T je_(malloc|free|realloc|calloc|memalign|aligned_alloc)$'
+     ```
+
 2. Add to build-dir `configparms`:
 
    ```makefile
@@ -39,6 +72,9 @@ Copy lines from `malloc/configparms.porting.example` into your **build directory
    which matters for allocator entrypoints used only via weak aliases.
 
 3. Rebuild libc; run your Phase 5 / smaller smoke tests before wider QA.
+   If `configparms` is changed after `libc.so` already exists, force a relink
+   through normal make dependencies (for example by touching `build-step*/libc_pic.os`
+   and rerunning `make -C build-step*`).
 
 ## tcmalloc
 
