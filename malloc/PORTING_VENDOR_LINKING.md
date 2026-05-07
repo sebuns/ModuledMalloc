@@ -96,6 +96,35 @@ Linking often requires **C++ runtime** and compatible ABIs — treat as **resear
 inside `libc.so`. Prefer out-of-process or `dlopen` test harnesses unless you own the
 full toolchain story.
 
+The 2026-05 tcmalloc native preflight used Bazelisk with the upstream CI-pinned
+Bazel version:
+
+```sh
+USE_BAZEL_VERSION=8.5.1 bazelisk build //tcmalloc:tcmalloc_internal_methods_only
+```
+
+Notes from that preflight:
+- Ubuntu `bazel-bootstrap` 4.2.3 did not recognize this checkout as a workspace
+  because it is `MODULE.bazel`/Bzlmod based.
+- Bazelisk defaulted to Bazel 9.1.0, but this failed during analysis in
+  protobuf/rules_cc toolchain setup. The tcmalloc CI scripts pin Bazel 8.5.1,
+  and `USE_BAZEL_VERSION=8.5.1` built the target successfully.
+- `bazel-bin/tcmalloc/libtcmalloc_internal_methods_only.lo` defines the bridge
+  entrypoints:
+  `TCMallocInternalMalloc`, `TCMallocInternalFree`,
+  `TCMallocInternalRealloc`, `TCMallocInternalCalloc`, and
+  `TCMallocInternalMemalign`.
+- A direct Bazel smoke under `//tcmalloc/porting_tools` linked and ran against
+  `//tcmalloc:tcmalloc_internal_methods_only`, confirming those internal methods
+  are callable outside tcmalloc's own tests.
+- The direct smoke binary did not export public `malloc`, `free`, `realloc`,
+  `calloc`, or `memalign` aliases, which makes `tcmalloc_internal_methods_only`
+  the right native-provider candidate for the bridge.
+- The same binary still had dynamic dependencies on `libstdc++.so.6`,
+  `libgcc_s.so.1`, and `libm.so.6`; this is the major blocker for direct
+  `libc.so` inclusion. Treat glibc linking as blocked until the C++ runtime and
+  dependency-closure policy is explicitly solved.
+
 ## Symbol/version script
 
 Adding new DT_NEEDED dependencies or exporting extra symbols may conflict with distro

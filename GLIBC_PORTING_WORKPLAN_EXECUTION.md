@@ -125,3 +125,33 @@ and ABI/lock/sysdeps validation under real allocator paths.
 - Remaining risk: this is still a controlled link/smoke/subset experiment, not
   a full allocator-policy proof. Full glibc test coverage, sanitizer-style
   stress, and tcmalloc native linking remain open.
+
+## 2026-05-07 tcmalloc native preflight
+
+- Confirmed that the tcmalloc checkout is Bzlmod based (`MODULE.bazel`) and
+  needs Bazelisk or a modern Bazel; Ubuntu `bazel-bootstrap` 4.2.3 reports
+  `bazel no_version` and does not recognize the checkout as a workspace.
+- Bazelisk works when pinned to the tcmalloc CI version:
+  `USE_BAZEL_VERSION=8.5.1`.
+- `USE_BAZEL_VERSION=8.5.1 bazelisk build //tcmalloc:tcmalloc_internal_methods_only`
+  completed successfully.
+- `bazel-bin/tcmalloc/libtcmalloc_internal_methods_only.lo` defines all bridge
+  weak-reference targets:
+  - `TCMallocInternalMalloc`
+  - `TCMallocInternalFree`
+  - `TCMallocInternalRealloc`
+  - `TCMallocInternalCalloc`
+  - `TCMallocInternalMemalign`
+- Added a small direct Bazel smoke in the tcmalloc workspace
+  (`//tcmalloc/porting_tools:tcmalloc_internal_direct_smoke`) and verified it
+  links and runs against `//tcmalloc:tcmalloc_internal_methods_only`.
+- Symbol/ABI preflight:
+  - The smoke binary exposes the `TCMallocInternal*` methods.
+  - It does not expose public `malloc`, `free`, `realloc`, `calloc`, or
+    `memalign` aliases, so `tcmalloc_internal_methods_only` is the best native
+    bridge candidate found so far.
+  - `ldd` still reports dynamic dependencies on `libstdc++.so.6`,
+    `libgcc_s.so.1`, and `libm.so.6`.
+- Current conclusion: tcmalloc native symbol availability is validated outside
+  glibc, but direct `libc.so` inclusion is blocked on an explicit C++ runtime
+  and dependency-closure policy.
