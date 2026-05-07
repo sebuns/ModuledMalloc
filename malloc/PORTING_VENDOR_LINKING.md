@@ -85,6 +85,9 @@ Copy lines from `malloc/configparms.porting.example` into your **build directory
    - `TIMEOUTFACTOR=10 make -C build-step12 subdirs=malloc check` completed with
      `361 PASS`; without the larger timeout,
      `malloc/tst-malloc-too-large-malloc-hugetlb2` timed out in WSL.
+   - `malloc/porting_native_stress_smoke.c` passed repeated manual stress runs
+     in default hook-off mode and jemalloc native mode, both with and without
+     `GLIBC_PORTING_SELFTEST=1`.
 
 ## tcmalloc
 

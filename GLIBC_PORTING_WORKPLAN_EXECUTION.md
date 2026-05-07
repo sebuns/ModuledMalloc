@@ -108,6 +108,15 @@ and ABI/lock/sysdeps validation under real allocator paths.
     native lane enabled.
   - `TIMEOUTFACTOR=10 make -C build-step12 subdirs=malloc check` completed with
     `361 PASS`.
+  - Added `malloc/porting_native_stress_smoke.c` as a manual stress smoke for
+    constructor-time allocation, pthread allocation churn, fork child allocation,
+    standalone child-mode allocation, `realloc`, `calloc`, and aligned allocation.
+    Built with:
+    `gcc -O2 -Wall -Wextra -pthread malloc/porting_native_stress_smoke.c -o /tmp/porting_native_stress_smoke`.
+  - The manual stress smoke passed 10 repeated runs each for:
+    - default hook-off parent and child modes
+    - jemalloc native parent and child modes with `GLIBC_PORTING_SELFTEST=1`
+    - jemalloc native parent and child modes without `GLIBC_PORTING_SELFTEST`
 - Test note: with the default 20 second test timeout,
   `malloc/tst-malloc-too-large-malloc-hugetlb2` timed out under WSL. Re-running
   the same test with `TIMEOUTFACTOR=10` passed in about 46 seconds, so this is
