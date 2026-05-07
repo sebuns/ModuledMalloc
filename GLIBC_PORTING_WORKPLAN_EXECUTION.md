@@ -96,11 +96,23 @@ and ABI/lock/sysdeps validation under real allocator paths.
   - `make -C build-step12` completed successfully.
   - `nm build-step12/libc.so` shows local `je_malloc`, `je_free`,
     `je_realloc`, `je_calloc`, `je_memalign`, and `je_aligned_alloc`.
+  - `nm -D build-step12/libc.so` shows no dynamic `je_*` or `__porting*`
+    exports, and `readelf -d build-step12/libc.so` still only reports
+    `ld-linux-x86-64.so.2` as `DT_NEEDED`.
   - Smoke passed with default hook-off path.
   - Smoke passed with `GLIBC_PORTING_ENABLE=1`,
     `GLIBC_PORTING_ALLOCATOR=jemalloc`,
     `GLIBC_PORTING_JEMALLOC_PROVIDER=native`, and
     `GLIBC_PORTING_SELFTEST=1`.
-- Remaining risk: this is still a controlled link/smoke experiment, not a full
-  allocator-policy proof. Fork/thread teardown, ABI export policy, and broader
-  malloc tests remain open.
+  - Fork/thread smoke passed with default hook-off path and with the jemalloc
+    native lane enabled.
+  - `TIMEOUTFACTOR=10 make -C build-step12 subdirs=malloc check` completed with
+    `361 PASS`.
+- Test note: with the default 20 second test timeout,
+  `malloc/tst-malloc-too-large-malloc-hugetlb2` timed out under WSL. Re-running
+  the same test with `TIMEOUTFACTOR=10` passed in about 46 seconds, so this is
+  tracked as an environment/runtime-duration issue rather than an allocator
+  correctness failure.
+- Remaining risk: this is still a controlled link/smoke/subset experiment, not
+  a full allocator-policy proof. Full glibc test coverage, sanitizer-style
+  stress, and tcmalloc native linking remain open.

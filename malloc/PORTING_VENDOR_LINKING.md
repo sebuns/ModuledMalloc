@@ -76,6 +76,16 @@ Copy lines from `malloc/configparms.porting.example` into your **build directory
    through normal make dependencies (for example by touching `build-step*/libc_pic.os`
    and rerunning `make -C build-step*`).
 
+   The 2026-05 Phase 7 jemalloc native-link experiment additionally verified:
+   - `nm -D build-step12/libc.so` did not dynamically export `je_*` or
+     `__porting*` symbols.
+   - `readelf -d build-step12/libc.so` did not add a jemalloc `DT_NEEDED`.
+   - default hook-off smoke and jemalloc native-lane smoke passed.
+   - fork/thread smoke passed in both default and jemalloc native-lane modes.
+   - `TIMEOUTFACTOR=10 make -C build-step12 subdirs=malloc check` completed with
+     `361 PASS`; without the larger timeout,
+     `malloc/tst-malloc-too-large-malloc-hugetlb2` timed out in WSL.
+
 ## tcmalloc
 
 Upstream tcmalloc C++ internals expose `TCMallocInternalMalloc` etc. (`tcmalloc.cc`).
