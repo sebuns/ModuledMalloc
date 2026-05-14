@@ -155,3 +155,59 @@ and ABI/lock/sysdeps validation under real allocator paths.
 - Current conclusion: tcmalloc native symbol availability is validated outside
   glibc, but direct `libc.so` inclusion is blocked on an explicit C++ runtime
   and dependency-closure policy.
+
+## 2026-05-12 tcmalloc native libc-link experiment
+
+- Created a separate glibc build directory:
+  `build-tcmalloc-native`.
+- Configured it with the same baseline options as `build-step12`:
+  `../configure --disable-sanity-checks --prefix=/usr`.
+- First `configparms` attempt added
+  `bazel-bin/tcmalloc/libtcmalloc_internal_methods_only.lo` directly to
+  `LDLIBS-c.so`.
+  - `make -C build-tcmalloc-native` completed successfully.
+  - Inspection showed `TCMallocInternal*` remained weak undefined in
+    `build-tcmalloc-native/libc.so`.
+  - Reason: the Bazel `.lo` is an ar archive, and weak references do not pull
+    archive members without `--whole-archive`.
+- Second attempt changed build-dir `configparms` to:
+  `LDLIBS-c.so += -Wl,--whole-archive $(TCMALLOC_INTERNAL_METHODS_LO) -Wl,--no-whole-archive`.
+  - Forced a relink by touching `build-tcmalloc-native/libc_pic.os`.
+  - `make -C build-tcmalloc-native` failed at `libc.so` link, as expected.
+  - Representative unresolved references:
+    - C++ runtime: `std::__throw_bad_array_new_length`,
+      `std::__throw_bad_alloc`, `operator new(unsigned long)`,
+      `__gxx_personality_v0`, C++ RTTI/vtable symbols.
+    - Abseil: `absl::lts_20260107::str_format_internal::SnprintF`,
+      `FormatUntyped`, and related formatting helpers.
+    - tcmalloc internals: e.g. `tcmalloc::tcmalloc_internal::Arena::Alloc`.
+- Current conclusion:
+  - Direct `libc.so` inclusion of the current
+    `tcmalloc_internal_methods_only` archive is blocked by incomplete
+    dependency closure and C++ runtime policy.
+  - `--whole-archive` is required for any archive-based tcmalloc candidate
+    because the bridge references are weak.
+  - The next useful tcmalloc path is either a deliberately flattened static
+    dependency closure with explicit C++ runtime policy, or a non-libc-contained
+    provider strategy such as a controlled DSO/dlopen shim.
+
+## 2026-05-14 tcmalloc path decision
+
+- Decision: stop treating direct tcmalloc inclusion into `libc.so` as the next
+  implementation path.
+- Rationale:
+  - `--whole-archive` is required for archive-based candidates because bridge
+    references are weak.
+  - Once archive members are pulled in, the current tcmalloc candidate requires
+    an unresolved C++ runtime, Abseil formatting helpers, and additional
+    tcmalloc internal dependency closure.
+  - Pulling that dependency set directly into `libc.so` remains too risky
+    without an explicit ABI, loader, exception/runtime, and dependency policy.
+- Selected next path: controlled non-libc-contained provider experiment.
+  - First target: external DSO/dlopen-style shim harness.
+  - The shim owns tcmalloc and its C++ dependency closure outside `libc.so`.
+  - No default glibc build should gain a new `DT_NEEDED` dependency.
+  - glibc-side `dlopen` integration is deferred until an external shim harness
+    proves the provider boundary.
+- Planning reference:
+  `docs/superpowers/specs/2026-05-14-tcmalloc-dso-shim-design.md`.

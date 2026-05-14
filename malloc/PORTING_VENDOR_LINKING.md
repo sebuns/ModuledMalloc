@@ -125,6 +125,17 @@ Notes from that preflight:
   `libc.so` inclusion. Treat glibc linking as blocked until the C++ runtime and
   dependency-closure policy is explicitly solved.
 
+Current path decision:
+- Direct tcmalloc inclusion into `libc.so` is blocked for the current candidate.
+- `--whole-archive` is required to pull archive members because the bridge uses
+  weak references, but doing so exposes unresolved C++ runtime, Abseil, and
+  tcmalloc-internal dependencies.
+- The selected next experiment is a controlled DSO/dlopen-style shim outside the
+  `libc.so` link unit. Treat this as test-only until an external harness proves
+  allocation, free, realloc, calloc, memalign, fork, and thread behavior.
+- Do not add a default `DT_NEEDED` dependency from glibc to tcmalloc in this
+  phase.
+
 ## Symbol/version script
 
 Adding new DT_NEEDED dependencies or exporting extra symbols may conflict with distro
